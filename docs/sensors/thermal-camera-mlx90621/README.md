@@ -2,7 +2,7 @@
 
 **Last Verified:** 2025-11-18  
 **Seeed Wiki:** https://wiki.seeedstudio.com/Grove-Thermal_Imaging_Camera-IR_Array_MLX90621_16x4/  
-**Library Repo:** https://github.com/Seeed-Studio/Seeed_Thermal_Camera_MLX9064x  
+**Library Repo:** https://github.com/Seeed-Studio/Seeed_Arduino_MLX9064x
 **Connection Type:** I2C
 
 ## Overview
@@ -12,7 +12,7 @@ The Grove Thermal Imaging Camera uses the MLX90621 infrared array sensor to crea
 ## Authoritative References
 
 - [Grove Thermal Imaging Camera - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Thermal_Imaging_Camera-IR_Array_MLX90621_16x4/)
-- [Seeed MLX9064x Library - GitHub](https://github.com/Seeed-Studio/Seeed_Thermal_Camera_MLX9064x)
+- [Seeed MLX9064x Library - GitHub](https://github.com/Seeed-Studio/Seeed_Arduino_MLX9064x)
 - [MLX90621 Datasheet - Melexis](https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90621)
 
 ## Hardware Setup
@@ -45,7 +45,7 @@ Install the Seeed Thermal Camera library:
 
 # Method 2: Manual installation
 cd ~/Arduino/libraries
-git clone https://github.com/Seeed-Studio/Seeed_Thermal_Camera_MLX9064x.git
+git clone https://github.com/Seeed-Studio/Seeed_Arduino_MLX9064x.git
 ```
 
 **Library Dependencies:**
@@ -65,7 +65,7 @@ git clone https://github.com/Seeed-Studio/Seeed_Thermal_Camera_MLX9064x.git
     4. 60° horizontal FOV, 16° vertical FOV
     5. Update rate configurable (0.5Hz to 32Hz)
   Author: Ben Jones 18/11/25
-  Source: https://github.com/Seeed-Studio/Seeed_Thermal_Camera_MLX9064x
+  Source: https://github.com/Seeed-Studio/Seeed_Arduino_MLX9064x
 */
 
 #include <Wire.h>

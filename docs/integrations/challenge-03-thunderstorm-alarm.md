@@ -531,7 +531,7 @@ This project teaches:
 - [LED Guide](../sensors/led/)
 - [Buzzer Guide](../sensors/buzzer/)
 - [Understanding Low Pressure Systems](https://www.weather.gov/jetstream/pressure)
-- [Barometric Pressure and Weather](https://www.weather.gov/source/zhu/ZHU_Training_Page/definitions/pressure/pressure.htm)
+- [Barometric Pressure and Weather](https://www.weather.gov/jetstream/pressure)
 
 ---
 

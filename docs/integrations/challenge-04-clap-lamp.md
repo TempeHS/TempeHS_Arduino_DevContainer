@@ -442,7 +442,7 @@ This project teaches:
 - [Loudness Sensor Guide](../sensors/loudness-sensor/)
 - [Relay Module Guide](../sensors/relay/)
 - [LED Guide](../sensors/led/)
-- [Arduino analogRead()](https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/)
+- [Arduino analogRead()](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogRead/)
 - [Debouncing Tutorial](https://www.arduino.cc/en/Tutorial/BuiltInExamples/Debounce)
 
 ---

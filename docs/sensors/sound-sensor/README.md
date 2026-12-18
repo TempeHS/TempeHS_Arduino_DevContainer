@@ -268,7 +268,7 @@ See [integration recipes](../../integrations/) for projects combining sound sens
 
 ## Additional Resources
 
-- [Arduino analogRead() Reference](https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/)
+- [Arduino analogRead() Reference](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogRead/)
 - [Electret Microphone Basics](https://en.wikipedia.org/wiki/Electret_microphone)
 
 ---

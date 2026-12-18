@@ -290,7 +290,7 @@ See [integration recipes](../../integrations/) for projects combining buzzer wit
 ## Additional Resources
 
 - [Arduino tone() Reference](https://www.arduino.cc/reference/en/language/functions/advanced-io/tone/)
-- [Arduino noTone() Reference](https://www.arduino.cc/reference/en/language/functions/advanced-io/notone/)
+- [Arduino noTone() Reference](https://docs.arduino.cc/language-reference/en/functions/advanced-io/noTone/)
 - [Arduino Songs Library](https://github.com/robsoncouto/arduino-songs)
 - [Musical Note Frequencies](https://en.wikipedia.org/wiki/Piano_key_frequencies)
 

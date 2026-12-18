@@ -234,7 +234,7 @@ See [integration recipes](../../integrations/) for projects using rotary potenti
 
 ## Additional Resources
 
-- [Arduino analogRead() Reference](https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/)
+- [Arduino analogRead() Reference](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogRead/)
 - [Arduino map() Function](https://www.arduino.cc/reference/en/language/functions/math/map/)
 - [Potentiometer Basics](https://en.wikipedia.org/wiki/Potentiometer)
 

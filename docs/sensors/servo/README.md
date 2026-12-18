@@ -438,7 +438,7 @@ See [integration recipes](../../integrations/) for projects combining servo with
 ## Additional Resources
 
 - [Arduino Servo Library Reference](https://www.arduino.cc/reference/en/libraries/servo/)
-- [Servo Motor Tutorial](https://www.arduino.cc/en/Tutorial/BuiltInExamples/Sweep)
+- [Servo Motor Library](https://docs.arduino.cc/libraries/servo/)
 - [How Servos Work](https://en.wikipedia.org/wiki/Servomotor)
 - [Powering Servos Guide](https://learn.adafruit.com/adafruit-arduino-lesson-14-servo-motors)
 

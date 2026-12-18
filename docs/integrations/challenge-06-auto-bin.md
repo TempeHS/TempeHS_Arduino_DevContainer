@@ -90,7 +90,7 @@ Or via Arduino IDE:
   References:
   - Gesture Sensor: https://wiki.seeedstudio.com/Grove-Gesture_v1.0/
   - Servo: https://wiki.seeedstudio.com/Grove-Servo/
-  - Library: https://github.com/Seeed-Studio/Seeed_Arduino_Gesture
+  - Library: https://github.com/Seeed-Studio/Grove_Gesture
 */
 
 #include <Wire.h>
@@ -563,7 +563,7 @@ This project teaches:
 - [Gesture Sensor Guide](../sensors/gesture/)
 - [Servo Motor Guide](../sensors/servo/)
 - [PAJ7620 Datasheet](https://datasheetspdf.com/pdf-file/1309990/PixArt/PAJ7620U2/1)
-- [Seeed Grove Gesture Library](https://github.com/Seeed-Studio/Seeed_Arduino_Gesture)
+- [Seeed Grove Gesture Library](https://github.com/Seeed-Studio/Grove_Gesture)
 - [Arduino Servo Library](https://www.arduino.cc/reference/en/libraries/servo/)
 
 ---

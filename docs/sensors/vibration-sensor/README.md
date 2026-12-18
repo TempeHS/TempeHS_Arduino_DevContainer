@@ -713,7 +713,7 @@ See [integration recipes](../../integrations/) for projects combining SW-420 wit
 ## Additional Resources
 
 - [SW-420 Datasheet](https://datasheet.lcsc.com/lcsc/2012081504_Shanghai-Nanyang-Sensing-Technology-SW-420_C202575.pdf)
-- [Vibration Sensor Applications](https://www.electronics-tutorials.ws/io/io_6.html)
+- [Vibration Applications](https://en.wikipedia.org/wiki/Vibration)
 - [Earthquake Early Warning Systems](https://earthquake.usgs.gov/research/earlywarning/)
 
 ---

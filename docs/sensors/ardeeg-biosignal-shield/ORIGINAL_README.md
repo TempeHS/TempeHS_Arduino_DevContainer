@@ -1,7 +1,7 @@
 # ardEEG shield for Arduino UNO R4 to measure EEG, EMG, and ECG bio-signals.      
 [Manual](https://colab.research.google.com/drive/1xW6fwzVdLH83zHoorjeWai6SdZoOanfA#scrollTo=nqHXFBm6J2XF)
 ## To Buy -   ardEEG is available in the  [market](https://pieeg.com/ardeeg/)
-[LinkedIn for updates](https://www.linkedin.com/company/96475004/admin/feed/posts/) 
+[LinkedIn for updates](https://www.linkedin.com/company/96475004/admin/feed/posts/)
 
 ## Easy start
 
@@ -85,7 +85,7 @@ Rakhmatulin, I. Low-Cost Shield ardEEG to Measure EEG with Arduino Uno R4 WiFi. 
 
 #### Contacts   
 http://pieeg.com/  
-[LinkedIn](https://www.linkedin.com/company/96475004/admin/feed/posts/)   
+[LinkedIn](https://www.linkedin.com/company/96475004/admin/feed/posts/)
 [Youtube](https://www.youtube.com/channel/UCVF-3Bp34LINLOQsyWNpcow)
 
 

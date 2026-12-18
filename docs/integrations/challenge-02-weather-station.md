@@ -441,7 +441,7 @@ This project teaches:
 - [Air Pressure Sensor Guide](../sensors/air-pressure/)
 - [OLED Display Guide](../sensors/oled-display/)
 - [U8g2 Reference Manual](https://github.com/olikraus/u8g2/wiki)
-- [Understanding Barometric Pressure](https://www.weather.gov/source/zhu/ZHU_Training_Page/definitions/pressure/pressure.htm)
+- [Understanding Barometric Pressure](https://www.weather.gov/jetstream/pressure)
 
 ---
 

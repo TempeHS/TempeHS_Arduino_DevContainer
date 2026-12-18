@@ -2,7 +2,7 @@
 
 **Last Verified:** 2025-11-17  
 **Seeed Wiki:** https://wiki.seeedstudio.com/Grove-Finger-clip_Heart_Rate_Sensor/  
-**Library Repo:** https://github.com/Seeed-Studio/Grove_MAX30102  
+**Library Repo:** https://github.com/sparkfun/SparkFun_MAX3010x_Sensor_Library
 **Connection Type:** I2C
 
 ## Overview
@@ -12,8 +12,8 @@ The Grove Finger-Clip Heart Rate Sensor uses the MAX30102 integrated pulse oxime
 ## Authoritative References
 
 - [Grove Finger-Clip Heart Rate Sensor - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Finger-clip_Heart_Rate_Sensor/)
-- [MAX30102 Library](https://github.com/Seeed-Studio/Grove_MAX30102)
-- [MAX30102 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX30102.pdf)
+- [MAX30102 Library](https://github.com/sparkfun/SparkFun_MAX3010x_Sensor_Library)
+- [MAX30102 Datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/max30102.pdf)
 
 ## Hardware Setup
 
@@ -51,7 +51,7 @@ Or via Arduino IDE: Sketch → Include Library → Manage Libraries → Search "
     4. MAX30102 provides HR and SpO2
   Author: Ben Jones 14/7/23
   Source: https://wiki.seeedstudio.com/Grove-Finger-clip_Heart_Rate_Sensor/
-  Library: https://github.com/Seeed-Studio/Grove_MAX30102
+  Library: https://github.com/sparkfun/SparkFun_MAX3010x_Sensor_Library
 */
 
 #include <Wire.h>
@@ -465,7 +465,7 @@ See [integration recipes](../../integrations/) for projects combining finger-cli
 
 ## Additional Resources
 
-- [MAX30102 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX30102.pdf)
+- [MAX30102 Datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/max30102.pdf)
 - [Pulse Oximetry Guide](https://en.wikipedia.org/wiki/Pulse_oximetry)
 - [Target Heart Rate Calculator](https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates)
 

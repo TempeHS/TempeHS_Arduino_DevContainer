@@ -13,7 +13,7 @@ The Grove LSM6DS3 combines a 3-axis accelerometer and 3-axis gyroscope in a sing
 
 - [Grove 6-Axis Accelerometer & Gyroscope - Seeed Wiki](https://wiki.seeedstudio.com/Grove-6-Axis_AccelerometerAndGyroscope/)
 - [Seeed_Arduino_LSM6DS3 Library - GitHub](https://github.com/Seeed-Studio/Seeed_Arduino_LSM6DS3)
-- [LSM6DS3 Datasheet - STMicroelectronics](https://www.st.com/resource/en/datasheet/lsm6ds3.pdf)
+- [LSM6DS3 Library - Seeed Studio](https://github.com/Seeed-Studio/Seeed_Arduino_LSM6DS3)
 
 ## Hardware Setup
 
@@ -712,7 +712,7 @@ See [integration recipes](../../integrations/) for projects combining LSM6DS3 wi
 
 ## Additional Resources
 
-- [LSM6DS3 Datasheet](https://www.st.com/resource/en/datasheet/lsm6ds3.pdf)
+- [LSM6DS3 Library](https://github.com/Seeed-Studio/Seeed_Arduino_LSM6DS3)
 - [IMU Fundamentals](https://www.sparkfun.com/pages/accel_gyro_guide)
 - [Sensor Fusion Algorithms](https://www.mdpi.com/1424-8220/15/8/19302)
 - [Complementary Filter Explained](https://www.pieter-jan.com/node/11)

@@ -248,7 +248,7 @@ See [integration recipes](../../integrations/) for projects combining LED with:
 ## Additional Resources
 
 - [Arduino digitalWrite() Reference](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/)
-- [Arduino analogWrite() Reference](https://www.arduino.cc/reference/en/language/functions/analog-io/analogwrite/)
+- [Arduino analogWrite() Reference](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogWrite/)
 - [PWM Explained](https://www.arduino.cc/en/Tutorial/PWM)
 
 ---

@@ -2,7 +2,7 @@
 
 **Last Verified:** 2025-11-17  
 **Seeed Wiki:** https://wiki.seeedstudio.com/Grove-Time_of_Flight_Distance_Sensor-VL53L0X/  
-**Library Repo:** https://github.com/Seeed-Studio/Seeed_VL53L0X  
+**Library Repo:** https://github.com/Seeed-Studio/Grove-Ranging-sensor-VL53L0X
 **Connection Type:** I2C
 
 ## Overview
@@ -12,7 +12,7 @@ The Grove VL53L0X is a Time-of-Flight (ToF) laser-ranging sensor providing preci
 ## Authoritative References
 
 - [Grove VL53L0X - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Time_of_Flight_Distance_Sensor-VL53L0X/)
-- [Seeed_VL53L0X Library - GitHub](https://github.com/Seeed-Studio/Seeed_VL53L0X)
+- [Seeed VL53L0X Library - GitHub](https://github.com/Seeed-Studio/Grove-Ranging-sensor-VL53L0X)
 - [VL53L0X Datasheet - STMicroelectronics](https://www.st.com/resource/en/datasheet/vl53l0x.pdf)
 
 ## Hardware Setup
@@ -50,7 +50,7 @@ Install the Seeed VL53L0X library:
 
 # Method 2: Manual installation
 cd ~/Arduino/libraries
-git clone https://github.com/Seeed-Studio/Seeed_VL53L0X.git
+git clone https://github.com/Seeed-Studio/Grove-Ranging-sensor-VL53L0X.git
 ```
 
 **Library Dependencies:**
@@ -69,7 +69,7 @@ git clone https://github.com/Seeed-Studio/Seeed_VL53L0X.git
     4. Works regardless of target color/reflectivity
     5. Eye-safe Class 1 infrared laser (940nm)
   Author: Ben Jones 14/7/23
-  Source: https://github.com/Seeed-Studio/Seeed_VL53L0X
+  Source: https://github.com/Seeed-Studio/Grove-Ranging-sensor-VL53L0X
 */
 
 #include <Wire.h>
@@ -323,7 +323,7 @@ void loop() {
 ## Testing Procedure
 
 1. Connect VL53L0X to I2C port
-2. Install Seeed_VL53L0X library
+2. Install the Grove_Ranging_sensor_VL53L0X library
 3. Upload basic example
 4. Open Serial Monitor (9600 baud)
 5. **Test minimum range:**

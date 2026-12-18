@@ -2,7 +2,7 @@
 
 **Last Verified:** 2025-11-17  
 **Seeed Wiki:** https://wiki.seeedstudio.com/Grove-3-Axis-Digital-Accelerometer-BMA400/  
-**Library Repo:** https://github.com/Seeed-Studio/Grove_BMA400  
+**Library Repo:** https://github.com/Seeed-Studio/Grove_3Axis_Digital_Accelerometer_BMA400
 **Connection Type:** I2C
 
 ## Overview
@@ -12,7 +12,7 @@ The Grove BMA400 is an ultra-low-power 3-axis digital accelerometer with step co
 ## Authoritative References
 
 - [Grove BMA400 - Seeed Wiki](https://wiki.seeedstudio.com/Grove-3-Axis-Digital-Accelerometer-BMA400/)
-- [Grove_BMA400 Library - GitHub](https://github.com/Seeed-Studio/Grove_BMA400)
+- [Grove_BMA400 Library - GitHub](https://github.com/Seeed-Studio/Grove_3Axis_Digital_Accelerometer_BMA400)
 - [BMA400 Datasheet - Bosch Sensortec](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bma400-ds000.pdf)
 
 ## Hardware Setup
@@ -43,7 +43,7 @@ Install the Grove BMA400 library:
 
 # Method 2: Manual installation
 cd ~/Arduino/libraries
-git clone https://github.com/Seeed-Studio/Grove_BMA400.git
+git clone https://github.com/Seeed-Studio/Grove_3Axis_Digital_Accelerometer_BMA400.git
 ```
 
 **Library Dependencies:**
@@ -61,7 +61,7 @@ git clone https://github.com/Seeed-Studio/Grove_BMA400.git
     3. Shake to see acceleration changes
     4. Ultra-low power consumption
   Author: Ben Jones 14/7/23
-  Source: https://github.com/Seeed-Studio/Grove_BMA400
+  Source: https://github.com/Seeed-Studio/Grove_3Axis_Digital_Accelerometer_BMA400
 */
 
 #include <Wire.h>
@@ -634,7 +634,7 @@ See [integration recipes](../../integrations/) for projects combining BMA400 wit
 ## Additional Resources
 
 - [BMA400 Datasheet - Bosch Sensortec](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bma400-ds000.pdf)
-- [Step Counter Algorithm Explanation](https://www.bosch-sensortec.com/media/boschsensortec/downloads/application_notes_1/bst-bma400-an000.pdf)
+- [Step Counter Algorithm and Sensor API](https://github.com/boschsensortec/BMA400_SensorAPI)
 - [Pedometer Accuracy Study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5491975/)
 
 ---

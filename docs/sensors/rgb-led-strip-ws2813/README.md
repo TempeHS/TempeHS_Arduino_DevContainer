@@ -667,7 +667,7 @@ See [integration recipes](../../integrations/) for projects combining RGB LED st
 ## Additional Resources
 
 - [FastLED Library Documentation](http://fastled.io/)
-- [WS2813 Datasheet](https://cdn-shop.adafruit.com/product-files/2842/WS2813+LED.pdf)
+- [WS2813 LED Datasheet](https://cdn-shop.adafruit.com/product-files/2842/WS2813+LED.pdf)
 - [NeoPixel Best Practices](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices)
 - [LED Strip Power Calculator](https://www.kasync.com/2016/09/22/led-strip-power-consumption-calculator/)
 
