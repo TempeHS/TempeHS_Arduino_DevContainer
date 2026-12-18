@@ -11,7 +11,7 @@ The Grove Gas Sensor (MQ9) detects carbon monoxide (CO), methane (CH4), and liqu
 ## Authoritative References
 
 - [Grove Gas Sensor MQ9 - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ9/)
-- [MQ-9 Datasheet](https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-9.pdf)
+- [Grove MQ-9 Product Page](https://www.seeedstudio.com/Grove-Gas-Sensor-MQ9.html)
 
 ## Hardware Setup
 
@@ -417,8 +417,8 @@ See [integration recipes](../../integrations/) for projects combining MQ9 gas se
 
 ## Additional Resources
 
-- [MQ-9 Datasheet](https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-9.pdf)
-- [Gas Sensor Tutorial](https://learn.sparkfun.com/tutorials/mq-gas-sensor-hookup-guide)
+- [Grove MQ-9 Product Page](https://www.seeedstudio.com/Grove-Gas-Sensor-MQ9.html)
+- [Gas Sensor Overview](https://en.wikipedia.org/wiki/Gas_detector)
 - [Carbon Monoxide Safety](https://www.cdc.gov/co/default.htm)
 
 ---

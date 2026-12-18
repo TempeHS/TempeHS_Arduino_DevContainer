@@ -13,7 +13,7 @@ The Grove Finger-Clip Heart Rate Sensor uses the MAX30102 integrated pulse oxime
 
 - [Grove Finger-Clip Heart Rate Sensor - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Finger-clip_Heart_Rate_Sensor/)
 - [MAX30102 Library](https://github.com/sparkfun/SparkFun_MAX3010x_Sensor_Library)
-- [MAX30102 Datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/max30102.pdf)
+- [MAX30102 Product Page](https://www.analog.com/en/products/max30102.html)
 
 ## Hardware Setup
 
@@ -465,7 +465,7 @@ See [integration recipes](../../integrations/) for projects combining finger-cli
 
 ## Additional Resources
 
-- [MAX30102 Datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/max30102.pdf)
+- [MAX30102 Product Page](https://www.analog.com/en/products/max30102.html)
 - [Pulse Oximetry Guide](https://en.wikipedia.org/wiki/Pulse_oximetry)
 - [Target Heart Rate Calculator](https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates)
 

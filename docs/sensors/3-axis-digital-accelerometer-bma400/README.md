@@ -1,7 +1,6 @@
 # Grove 3-Axis Digital Accelerometer (BMA400)
 
 **Last Verified:** 2025-11-17  
-**Seeed Wiki:** https://wiki.seeedstudio.com/Grove-3-Axis-Digital-Accelerometer-BMA400/  
 **Library Repo:** https://github.com/Seeed-Studio/Grove_3Axis_Digital_Accelerometer_BMA400
 **Connection Type:** I2C
 
@@ -11,7 +10,7 @@ The Grove BMA400 is an ultra-low-power 3-axis digital accelerometer with step co
 
 ## Authoritative References
 
-- [Grove BMA400 - Seeed Wiki](https://wiki.seeedstudio.com/Grove-3-Axis-Digital-Accelerometer-BMA400/)
+- [Grove BMA400 Library - Seeed](https://github.com/Seeed-Studio/Grove_3Axis_Digital_Accelerometer_BMA400)
 - [Grove_BMA400 Library - GitHub](https://github.com/Seeed-Studio/Grove_3Axis_Digital_Accelerometer_BMA400)
 - [BMA400 Datasheet - Bosch Sensortec](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bma400-ds000.pdf)
 

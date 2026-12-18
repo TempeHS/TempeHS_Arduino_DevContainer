@@ -11,7 +11,7 @@ The Grove Dust Sensor (PPD42NS) detects particulate matter (PM) in air using opt
 ## Authoritative References
 
 - [Grove Dust Sensor - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Dust_Sensor/)
-- [PPD42NS Datasheet](http://www.seeedstudio.com/wiki/images/4/4c/Grove_-_Dust_sensor.pdf)
+- [Grove Dust Sensor Guide](https://wiki.seeedstudio.com/Grove-Dust_Sensor/)
 
 ## Hardware Setup
 
@@ -335,7 +335,7 @@ See [integration recipes](../../integrations/) for projects combining dust senso
 
 ## Additional Resources
 
-- [PPD42NS Datasheet](http://www.seeedstudio.com/wiki/images/4/4c/Grove_-_Dust_sensor.pdf)
+- [Grove Dust Sensor Guide](https://wiki.seeedstudio.com/Grove-Dust_Sensor/)
 - [Air Quality Monitoring Guide](https://www.airnow.gov/)
 - [Particle Pollution Basics](https://www.epa.gov/pm-pollution)
 

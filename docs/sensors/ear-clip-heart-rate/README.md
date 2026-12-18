@@ -444,7 +444,7 @@ See [integration recipes](../../integrations/) for projects combining heart rate
 ## Additional Resources
 
 - [Photoplethysmography Theory](https://en.wikipedia.org/wiki/Photoplethysmogram)
-- [Heart Rate Variability](https://www.health.harvard.edu/heart-health/heart-rate-variability)
+- [Heart Rate Variability](https://www.heart.org/en/healthy-living/fitness/fitness-basics/heart-rate-variability)
 - [Target Heart Rate Zones](https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates)
 
 ---

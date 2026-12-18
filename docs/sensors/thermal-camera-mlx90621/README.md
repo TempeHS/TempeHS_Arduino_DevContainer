@@ -1,7 +1,7 @@
 # Grove Thermal Imaging Camera (MLX90621)
 
 **Last Verified:** 2025-11-18  
-**Seeed Wiki:** https://wiki.seeedstudio.com/Grove-Thermal_Imaging_Camera-IR_Array_MLX90621_16x4/  
+**MLX90621 Datasheet:** https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90621
 **Library Repo:** https://github.com/Seeed-Studio/Seeed_Arduino_MLX9064x
 **Connection Type:** I2C
 
@@ -11,7 +11,7 @@ The Grove Thermal Imaging Camera uses the MLX90621 infrared array sensor to crea
 
 ## Authoritative References
 
-- [Grove Thermal Imaging Camera - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Thermal_Imaging_Camera-IR_Array_MLX90621_16x4/)
+- [MLX90621 Datasheet - Melexis](https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90621)
 - [Seeed MLX9064x Library - GitHub](https://github.com/Seeed-Studio/Seeed_Arduino_MLX9064x)
 - [MLX90621 Datasheet - Melexis](https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90621)
 

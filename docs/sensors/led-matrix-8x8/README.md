@@ -666,8 +666,8 @@ See [integration recipes](../../integrations/) for projects combining LED Matrix
 ## Additional Resources
 
 - [HT16K33 Datasheet](https://www.holtek.com/documents/10179/116711/HT16K33v120.pdf)
-- [LED Matrix Basics](https://learn.adafruit.com/led-matrices)
-- [8×8 Matrix Games](https://www.instructables.com/Arduino-8x8-LED-Matrix-Games/)
+- [LED Matrix Basics](https://learn.adafruit.com/adafruit-led-backpack)
+- [8×8 Matrix Games](https://learn.adafruit.com/adafruit-led-backpack)
 
 ---
 

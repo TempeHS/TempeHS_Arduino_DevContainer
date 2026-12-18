@@ -405,7 +405,7 @@ See [integration recipes](../../integrations/) for projects combining soil moist
 ## Additional Resources
 
 - [Capacitive Sensing Guide](https://en.wikipedia.org/wiki/Capacitive_sensing)
-- [Plant Watering Needs](https://www.gardenersworld.com/how-to/grow-plants/how-to-water-plants/)
+- [Plant Watering Needs](https://www.epa.gov/watersense/watering-tips)
 - [Soil Moisture Basics](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
 
 ---

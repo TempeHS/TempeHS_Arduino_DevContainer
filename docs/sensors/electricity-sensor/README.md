@@ -12,7 +12,7 @@ The Grove Electricity Sensor measures AC current up to 5A using a non-invasive c
 
 - [Grove Electricity Sensor - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Electricity_Sensor/)
 - [Current Transformer Basics](https://en.wikipedia.org/wiki/Current_transformer)
-- [Non-Invasive Current Sensor Tutorial](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/introduction)
+- [Current Transformer Monitoring](https://docs.openenergymonitor.org/)
 
 ## Hardware Setup
 
@@ -600,9 +600,9 @@ See [integration recipes](../../integrations/) for projects combining electricit
 
 ## Additional Resources
 
-- [Current Transformer Tutorial](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/introduction)
+- [Current Transformer Monitoring](https://docs.openenergymonitor.org/)
 - [RMS Calculation Explained](https://en.wikipedia.org/wiki/Root_mean_square)
-- [AC Power Measurement](https://www.maximintegrated.com/en/design/technical-documents/app-notes/3/3997.html)
+- [AC Power Measurement](https://en.wikipedia.org/wiki/AC_power)
 
 ---
 

@@ -567,7 +567,7 @@ See [integration recipes](../../integrations/) for projects combining I2C hub wi
 
 ## Additional Resources
 
-- [I2C Protocol Specification](https://www.nxp.com/docs/en/user-guide/UM10204.pdf)
+- [I2C Protocol Overview](https://en.wikipedia.org/wiki/I%C2%B2C)
 - [I2C Address List](https://learn.adafruit.com/i2c-addresses/the-list)
 - [I2C Troubleshooting Guide](https://learn.sparkfun.com/tutorials/i2c)
 

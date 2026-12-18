@@ -715,7 +715,7 @@ See [integration recipes](../../integrations/) for projects combining LSM6DS3 wi
 - [LSM6DS3 Library](https://github.com/Seeed-Studio/Seeed_Arduino_LSM6DS3)
 - [IMU Fundamentals](https://www.sparkfun.com/pages/accel_gyro_guide)
 - [Sensor Fusion Algorithms](https://www.mdpi.com/1424-8220/15/8/19302)
-- [Complementary Filter Explained](https://www.pieter-jan.com/node/11)
+- [Complementary Filter Explained](https://en.wikipedia.org/wiki/Complementary_filter)
 
 ---
 

@@ -349,7 +349,7 @@ See [integration recipes](../../integrations/) for projects combining water sens
 ## Additional Resources
 
 - [Water Detection Systems](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
-- [Leak Detection Guide](https://en.wikipedia.org/wiki/Water_detection)
+- [Leak Detection Guide](https://en.wikipedia.org/wiki/Water_sensor)
 - [Sensor Maintenance Tips](https://wiki.seeedstudio.com/Grove-Water_Sensor/)
 
 ---

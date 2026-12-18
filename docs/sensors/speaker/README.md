@@ -693,9 +693,9 @@ See [integration recipes](../../integrations/) for projects combining speaker wi
 ## Additional Resources
 
 - [Arduino Tone Tutorial](https://www.arduino.cc/en/Tutorial/ToneMelody)
-- [Musical Note Frequencies](https://pages.mtu.edu/~suits/notefreqs.html)
+- [Musical Note Frequencies](https://en.wikipedia.org/wiki/Piano_key_frequencies)
 - [LM386 Application Notes](https://www.ti.com/lit/ds/symlink/lm386.pdf)
-- [Sound Effect Programming](https://www.instructables.com/Arduino-Sound-Effects/)
+- [Sound Effect Programming](https://www.arduino.cc/en/Tutorial/ToneMelody)
 
 ---
 

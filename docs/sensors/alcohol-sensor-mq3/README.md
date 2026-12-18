@@ -12,7 +12,7 @@ The Grove MQ-3 gas sensor detects alcohol vapor (ethanol) and is suitable for br
 
 - [Grove Gas Sensor MQ-3 - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ3/)
 - [MQ-3 Datasheet](https://www.sparkfun.com/datasheets/Sensors/MQ-3.pdf)
-- [MQ Sensor Series Guide](https://learn.sparkfun.com/tutorials/gas-sensor-guide)
+- [Gas Sensor Overview](https://en.wikipedia.org/wiki/Gas_detector)
 
 ## Hardware Setup
 
@@ -692,9 +692,9 @@ See [integration recipes](../../integrations/) for projects combining MQ-3 with:
 ## Additional Resources
 
 - [MQ-3 Datasheet](https://www.sparkfun.com/datasheets/Sensors/MQ-3.pdf)
-- [MQ Sensor Tutorial - SparkFun](https://learn.sparkfun.com/tutorials/gas-sensor-guide)
+- [Gas Sensor Overview](https://en.wikipedia.org/wiki/Gas_detector)
 - [Alcohol Detection Technology](https://www.nhtsa.gov/technology-innovation/alcohol-detection)
-- [Breathalyzer Types Comparison](https://www.bactrack.com/blogs/expert-center/35040645-breathalyzer-types)
+- [Breathalyzer Types Comparison](https://en.wikipedia.org/wiki/Breathalyzer)
 
 ---
 

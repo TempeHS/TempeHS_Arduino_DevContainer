@@ -700,7 +700,7 @@ See [integration recipes](../../integrations/) for projects combining VL53L0X wi
 ## Additional Resources
 
 - [VL53L0X Datasheet](https://www.st.com/resource/en/datasheet/vl53l0x.pdf)
-- [Time-of-Flight Explained](https://www.st.com/en/imaging-and-photonics-solutions/time-of-flight-sensors.html)
+- [Time-of-Flight Explained](https://en.wikipedia.org/wiki/Time-of-flight_camera)
 - [Laser Safety Standards](https://www.fda.gov/radiation-emitting-products/laser-products-and-instruments)
 
 ---

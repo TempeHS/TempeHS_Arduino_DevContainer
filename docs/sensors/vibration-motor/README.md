@@ -641,7 +641,7 @@ See [integration recipes](../../integrations/) for projects combining vibration 
 ## Additional Resources
 
 - [Haptic Feedback Patterns](https://www.immersion.com/haptics/)
-- [Vibration Motor Selection Guide](https://www.precisionmicrodrives.com/vibration-motors/vibration-motor-comparison-guide/)
+- [Vibration Motor Selection Guide](https://www.precisionmicrodrives.com/content/ab-004-using-piezo-vibration-motors/)
 - [Arduino PWM Guide](https://www.arduino.cc/en/Tutorial/PWM)
 
 ---

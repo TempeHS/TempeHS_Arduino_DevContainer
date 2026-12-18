@@ -588,8 +588,8 @@ See [integration recipes](../../integrations/) for projects combining Collision 
 
 ## Additional Resources
 
-- [Mechanical Switch Basics](https://www.electronics-tutorials.ws/io/io_2.html)
-- [Robot Bumper Design Guide](https://www.instructables.com/Robot-Bumper-Sensors/)
+- [Mechanical Switch Basics](https://en.wikipedia.org/wiki/Electrical_switch)
+- [Robot Bumper Design Guide](../../integrations/)
 - [Contact Debouncing Techniques](https://www.arduino.cc/en/Tutorial/BuiltInExamples/Debounce)
 
 ---

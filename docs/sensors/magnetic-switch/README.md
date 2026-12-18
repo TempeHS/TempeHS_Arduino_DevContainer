@@ -479,7 +479,7 @@ See [integration recipes](../../integrations/) for projects combining magnetic s
 ## Additional Resources
 
 - [Reed Switch Theory](https://en.wikipedia.org/wiki/Reed_switch)
-- [Magnetic Field Basics](https://learn.sparkfun.com/tutorials/magnetic-switch-hookup-guide)
+- [Reed Switch Overview](https://en.wikipedia.org/wiki/Reed_switch)
 - [Security System Design](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
 
 ---

@@ -562,7 +562,7 @@ This project teaches:
 
 - [Gesture Sensor Guide](../sensors/gesture/)
 - [Servo Motor Guide](../sensors/servo/)
-- [PAJ7620 Datasheet](https://datasheetspdf.com/pdf-file/1309990/PixArt/PAJ7620U2/1)
+- [PAJ7620U2 Datasheet](http://wiki.seeedstudio.com/Grove-Gesture_v1.0/#resources)
 - [Seeed Grove Gesture Library](https://github.com/Seeed-Studio/Grove_Gesture)
 - [Arduino Servo Library](https://www.arduino.cc/reference/en/libraries/servo/)
 

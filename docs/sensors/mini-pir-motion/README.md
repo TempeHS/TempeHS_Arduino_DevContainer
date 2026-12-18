@@ -1,7 +1,7 @@
 # Grove Mini PIR Motion Sensor
 
 **Last Verified:** 2025-11-17  
-**Seeed Wiki:** https://wiki.seeedstudio.com/Grove-mini_PIR_motion_sensor/  
+**Seeed Wiki:** https://wiki.seeedstudio.com/Grove-PIR_Motion_Sensor/
 **Connection Type:** Digital
 
 ## Overview
@@ -10,7 +10,7 @@ The Grove Mini PIR (Passive Infrared) Motion Sensor detects human/animal movemen
 
 ## Authoritative References
 
-- [Grove Mini PIR Motion Sensor - Seeed Wiki](https://wiki.seeedstudio.com/Grove-mini_PIR_motion_sensor/)
+- [Grove PIR Motion Sensor - Seeed Wiki](https://wiki.seeedstudio.com/Grove-PIR_Motion_Sensor/)
 - [PIR Sensor Technology Explained](https://www.adafruit.com/product/189)
 
 ## Hardware Setup
@@ -45,7 +45,7 @@ No library required - uses standard `digitalRead()`.
     4. 170° wide detection angle
     5. 2.5s delay between detections
   Author: Ben Jones 14/7/23
-  Source: https://wiki.seeedstudio.com/Grove-mini_PIR_motion_sensor/
+  Source: https://wiki.seeedstudio.com/Grove-PIR_Motion_Sensor/
 */
 
 const int pirPin = 2;

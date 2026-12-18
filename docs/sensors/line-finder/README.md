@@ -310,8 +310,8 @@ See [integration recipes](../../integrations/) for projects combining line finde
 ## Additional Resources
 
 - [Line Following Robot Tutorial](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
-- [ITR20001/T Datasheet](https://www.everlight.com/file/ProductFile/ITR20001-F43.pdf)
-- [Building Line Followers](https://en.wikipedia.org/wiki/Line_following_robot)
+- [Grove Line Finder Wiki](https://wiki.seeedstudio.com/Grove-Line_Finder/)
+- [Building Line Followers](https://wiki.seeedstudio.com/Grove-Line_Finder/)
 
 ---
 

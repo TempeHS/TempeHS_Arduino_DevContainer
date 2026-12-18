@@ -695,8 +695,8 @@ See [integration recipes](../../integrations/) for projects combining LCD with:
 ## Additional Resources
 
 - [HD44780 Datasheet](https://www.sparkfun.com/datasheets/LCD/HD44780.pdf)
-- [LCD Character Map](https://www.sparkfun.com/datasheets/LCD/HD44780_CharacterSet.pdf)
-- [PCA9633 RGB Driver Datasheet](https://www.nxp.com/docs/en/data-sheet/PCA9633.pdf)
+- [LCD Controller Overview](https://en.wikipedia.org/wiki/Hitachi_HD44780_LCD_controller)
+- [PCA9633 RGB Driver Product Page](https://www.nxp.com/products/PCA9633)
 
 ---
 

@@ -13,7 +13,7 @@ The Grove 12-Key Capacitive Touch Sensor detects touch on 12 independent channel
 
 - [Grove 12-Key Capacitive Touch - Seeed Wiki](https://wiki.seeedstudio.com/Grove-12-Key-Capacitive-I2C-Touch-Sensor-V3-MPR121/)
 - [Adafruit MPR121 Library - GitHub](https://github.com/adafruit/Adafruit_MPR121)
-- [MPR121 Datasheet - NXP](https://www.nxp.com/docs/en/data-sheet/MPR121.pdf)
+- [MPR121 Product Page - NXP](https://www.nxp.com/products/MPR121)
 
 ## Hardware Setup
 
@@ -666,8 +666,8 @@ See [integration recipes](../../integrations/) for projects combining 12-key tou
 
 ## Additional Resources
 
-- [MPR121 Datasheet](https://www.nxp.com/docs/en/data-sheet/MPR121.pdf)
-- [Capacitive Sensing Guide](https://learn.sparkfun.com/tutorials/capacitive-touch-sensor-hookup-guide)
+- [MPR121 Product Page](https://www.nxp.com/products/MPR121)
+- [Capacitive Touch Sensor Tutorial](https://learn.adafruit.com/adafruit-mpr121-12-key-capacitive-touch-sensor-breakout-tutorial)
 - [Adafruit MPR121 Tutorial](https://learn.adafruit.com/adafruit-mpr121-12-key-capacitive-touch-sensor-breakout-tutorial)
 
 ---

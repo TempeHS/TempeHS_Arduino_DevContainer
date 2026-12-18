@@ -11,7 +11,7 @@ The Grove WS2813 RGB LED Strip features individually addressable RGB LEDs with 3
 ## Authoritative References
 
 - [Grove WS2813 RGB LED Strip - Seeed Product](https://www.seeedstudio.com/Grove-WS2813-RGB-LED-Strip-Waterproof-30-LED-m-1m.html)
-- [WS2813 LED Datasheet](https://cdn-shop.adafruit.com/product-files/2842/WS2813+LED.pdf)
+- [WS2813 LED Guide](https://en.wikipedia.org/wiki/LED_strip_light)
 - [FastLED Library Documentation](http://fastled.io/)
 - [Adafruit NeoPixel Guide](https://learn.adafruit.com/adafruit-neopixel-uberguide)
 
@@ -667,7 +667,7 @@ See [integration recipes](../../integrations/) for projects combining RGB LED st
 ## Additional Resources
 
 - [FastLED Library Documentation](http://fastled.io/)
-- [WS2813 LED Datasheet](https://cdn-shop.adafruit.com/product-files/2842/WS2813+LED.pdf)
+- [WS2813 LED Guide](https://en.wikipedia.org/wiki/LED_strip_light)
 - [NeoPixel Best Practices](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices)
 - [LED Strip Power Calculator](https://www.kasync.com/2016/09/22/led-strip-power-consumption-calculator/)
 
