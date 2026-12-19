@@ -1,7 +1,8 @@
 # Grove Thermal Imaging Camera (MLX90621)
 
 **Last Verified:** 2025-11-18  
-**MLX90621 Datasheet:** https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90621
+**Product Page:** https://www.seeedstudio.com/Grove-Thermal-Imaging-Camera-MLX90621-BAB-16x4-IR-Array-with-60-FOV-p-5266.html  
+**Seeed Product Datasheet:** https://files.seeedstudio.com/Bazaar/product_pdf/101020993.pdf  
 **Library Repo:** https://github.com/Seeed-Studio/Seeed_Arduino_MLX9064x
 **Connection Type:** I2C
 
@@ -11,9 +12,10 @@ The Grove Thermal Imaging Camera uses the MLX90621 infrared array sensor to crea
 
 ## Authoritative References
 
-- [MLX90621 Datasheet - Melexis](https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90621)
+- [Grove Thermal Imaging Camera (MLX90621) - Seeed Product](https://www.seeedstudio.com/Grove-Thermal-Imaging-Camera-MLX90621-BAB-16x4-IR-Array-with-60-FOV-p-5266.html)
+- [Grove Thermal Imaging Camera (MLX90621) Datasheet - Seeed](https://files.seeedstudio.com/Bazaar/product_pdf/101020993.pdf)
 - [Seeed MLX9064x Library - GitHub](https://github.com/Seeed-Studio/Seeed_Arduino_MLX9064x)
-- [MLX90621 Datasheet - Melexis](https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90621)
+- [MLX90621 Datasheet - Melexis](https://www.melexis.com/-/media/files/documents/datasheets/MLX90621-datasheet-melexis.pdf)
 
 ## Hardware Setup
 
@@ -32,7 +34,7 @@ The Grove Thermal Imaging Camera uses the MLX90621 infrared array sensor to crea
 - **EEPROM:** Factory calibration data stored on-chip
 - **Wiring:** Connect to Grove Base Shield I2C port using 4-pin Grove cable
 
-![Grove Thermal Camera](https://files.seeedstudio.com/wiki/Grove-Thermal_Imaging_Camera-IR_Array_MLX90621_16x4/img/main.jpg)
+![Grove Thermal Camera](https://media-cdn.seeedstudio.com/media/catalog/product/1/1/1111.jpg)
 
 ## Software Prerequisites
 
@@ -714,9 +716,9 @@ See [integration recipes](../../integrations/) for projects combining thermal ca
 
 ## Additional Resources
 
-- [MLX90621 Datasheet](https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90621)
-- [Thermal Imaging Tutorial](https://www.melexis.com/en/documents/tutorials/thermal-imaging-explained)
-- [IR Thermometry Guide](https://www.flir.com/discover/professional-tools/what-is-infrared-thermography/)
+- [MLX90621 Datasheet](https://www.melexis.com/-/media/files/documents/datasheets/MLX90621-datasheet-melexis.pdf)
+- [Thermography - Wikipedia](https://en.wikipedia.org/wiki/Thermography)
+- [What Is Infrared? - Teledyne FLIR](https://www.flir.com/discover/what-is-infrared/)
 
 ---
 

@@ -11,7 +11,7 @@ The Grove Relay is an electronically operated switch that allows the Arduino to 
 ## Authoritative References
 
 - [Grove Relay - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Relay/)
-- [Relay Basics - Arduino Tutorial](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
+- [Relay Module Arduino Tutorial - Last Minute Engineers](https://lastminuteengineers.com/one-channel-relay-module-arduino-tutorial/)
 
 ## Hardware Setup
 
@@ -413,7 +413,7 @@ See [integration recipes](../../integrations/) for projects combining relay with
 ## Additional Resources
 
 - [Relay Basics - Tutorial](https://learn.sparkfun.com/tutorials/beefcake-relay-control-hookup-guide)
-- [Electrical Safety Guide](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
+- [Electrical Safety - OSHA](https://www.osha.gov/electrical)
 - [Relay Selection Guide](https://en.wikipedia.org/wiki/Relay)
 
 ---

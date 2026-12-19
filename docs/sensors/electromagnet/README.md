@@ -11,7 +11,7 @@ The Grove Electromagnet is a powerful coil that generates a magnetic field when 
 ## Authoritative References
 
 - [Grove Electromagnet - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Electromagnet/)
-- [Electromagnet Basics Tutorial](https://learn.sparkfun.com/tutorials/transistors/applications-i-switches)
+- [Transistors as Switches - SparkFun](https://learn.sparkfun.com/tutorials/transistors/applications-i-switches)
 
 ## Hardware Setup
 

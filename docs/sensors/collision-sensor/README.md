@@ -27,7 +27,7 @@ The Grove Collision Sensor detects physical impact or collision using a spring-l
 - **Debounce:** Recommended in software
 - **Wiring:** Connect to Grove Base Shield digital port using 4-pin Grove cable
 
-![Grove Collision Sensor](https://files.seeedstudio.com/wiki/Grove-Collision_Sensor/img/Collision_Sensor.jpg)
+![Grove Collision Sensor](https://files.seeedstudio.com/wiki/Grove-Collision_Sensor/img/Grove_–_Collision_Sensor_photo.jpg)
 
 ## Software Prerequisites
 
@@ -590,7 +590,7 @@ See [integration recipes](../../integrations/) for projects combining Collision 
 
 - [Mechanical Switch Basics](https://en.wikipedia.org/wiki/Electrical_switch)
 - [Robot Bumper Design Guide](../../integrations/)
-- [Contact Debouncing Techniques](https://www.arduino.cc/en/Tutorial/BuiltInExamples/Debounce)
+- [Contact Debouncing Techniques](https://docs.arduino.cc/built-in-examples/digital/Debounce/)
 
 ---
 

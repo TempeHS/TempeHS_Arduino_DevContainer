@@ -22,7 +22,7 @@ The Grove Sound Sensor detects sound intensity (loudness) in the environment. Re
 - **Sensitivity:** Adjustable via onboard potentiometer
 - **Wiring:** Connect to Grove Base Shield analog port using 4-pin Grove cable
 
-![Grove Sound Sensor](https://files.seeedstudio.com/wiki/Grove_Sound_Sensor/images/page_small_1.jpg)
+![Grove Sound Sensor](https://files.seeedstudio.com/wiki/Grove_Sound_Sensor/img/page_small_1.jpg)
 
 ## Software Prerequisites
 

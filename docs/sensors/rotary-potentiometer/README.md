@@ -22,7 +22,7 @@ The Grove Rotary Angle Sensor produces analog output between 0 and Vcc (5V). The
 - **Angular Range:** 300 degrees (not full 360°)
 - **Wiring:** Connect to Grove Base Shield analog port using 4-pin Grove cable
 
-![Grove Rotary Angle Sensor](https://files.seeedstudio.com/wiki/Grove-Rotary_Angle_Sensor/img/rotary_angle_sensor.jpg)
+![Grove Rotary Angle Sensor](https://files.seeedstudio.com/wiki/Grove-Rotary_Angle_Sensor/img/rotary.jpg)
 
 ## Software Prerequisites
 
@@ -235,7 +235,7 @@ See [integration recipes](../../integrations/) for projects using rotary potenti
 ## Additional Resources
 
 - [Arduino analogRead() Reference](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogRead/)
-- [Arduino map() Function](https://www.arduino.cc/reference/en/language/functions/math/map/)
+- [Arduino map() Function](https://docs.arduino.cc/language-reference/en/functions/math/map/)
 - [Potentiometer Basics](https://en.wikipedia.org/wiki/Potentiometer)
 
 ---

@@ -1,7 +1,7 @@
 # Grove Air Pressure Sensor (BMP280)
 
 **Last Verified:** 2025-11-17  
-**Seeed Wiki:** https://wiki.seeedstudio.com/Grove-Barometer_Sensor/  
+**Seeed Wiki:** https://wiki.seeedstudio.com/Grove-Barometer_Sensor-BMP280/  
 **Library Repo:** https://github.com/Seeed-Studio/Grove_BMP280  
 **Connection Type:** I2C
 
@@ -11,7 +11,7 @@ The Grove Air Pressure Sensor (BMP280) measures barometric pressure and temperat
 
 ## Authoritative References
 
-- [Grove Barometer Sensor (BMP280) - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Barometer_Sensor/)
+- [Grove Barometer Sensor (BMP280) - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Barometer_Sensor-BMP280/)
 - [Grove_BMP280 Library](https://github.com/Seeed-Studio/Grove_BMP280)
 
 ## Hardware Setup
@@ -45,7 +45,7 @@ Or via Arduino IDE: Sketch → Include Library → Manage Libraries → Search "
     2. Operating temperature: -40 to 85°C
     3. Pressure range: 300 - 1100 hPa with ±1.0 hPa accuracy
   Author: Ben Jones 14/7/23
-  Source: https://wiki.seeedstudio.com/Grove-Barometer_Sensor/
+  Source: https://wiki.seeedstudio.com/Grove-Barometer_Sensor-BMP280/
   Library: https://github.com/Seeed-Studio/Grove_BMP280
 */
 

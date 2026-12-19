@@ -2,7 +2,7 @@
 
 **Last Verified:** 2025-11-17  
 **Seeed Wiki:** https://wiki.seeedstudio.com/Grove-Gesture_v1.0/  
-**Library Repo:** https://github.com/Seeed-Studio/Gesture_PAJ7620  
+**Library Repo:** https://github.com/Seeed-Studio/Grove_Gesture  
 **Connection Type:** I2C
 
 ## Overview
@@ -12,8 +12,8 @@ The Grove Gesture Sensor detects 9 basic gestures using infrared sensors: Up, Do
 ## Authoritative References
 
 - [Grove Gesture Sensor - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Gesture_v1.0/)
-- [Gesture_PAJ7620 Library](https://github.com/Seeed-Studio/Gesture_PAJ7620)
-- [PAJ7620U2 Datasheet](http://wiki.seeedstudio.com/Grove-Gesture_v1.0/#resources)
+- [Grove_Gesture Library](https://github.com/Seeed-Studio/Grove_Gesture)
+- [PAJ7620U2 Datasheet](https://files.seeedstudio.com/wiki/Grove_Gesture_V_1.0/res/PAJ7620U2_DS_v1.5_05012022_Confidential.pdf)
 
 ## Hardware Setup
 
@@ -50,7 +50,7 @@ Or via Arduino IDE: Sketch → Include Library → Manage Libraries → Search "
     3. 9 gestures: Up, Down, Left, Right, Forward, Backward, CW, CCW, Wave
   Author: Ben Jones 14/7/23
   Source: https://wiki.seeedstudio.com/Grove-Gesture_v1.0/
-  Library: https://github.com/Seeed-Studio/Gesture_PAJ7620
+  Library: https://github.com/Seeed-Studio/Grove_Gesture
 */
 
 #include <Wire.h>
@@ -455,13 +455,13 @@ See [integration recipes](../../integrations/) for projects combining gesture se
 
 ## Additional Resources
 
-- [PAJ7620U2 Datasheet](http://wiki.seeedstudio.com/Grove-Gesture_v1.0/#resources)
-- [Library Examples](https://github.com/Seeed-Studio/Gesture_PAJ7620/tree/master/examples)
+- [PAJ7620U2 Datasheet](https://files.seeedstudio.com/wiki/Grove_Gesture_V_1.0/res/PAJ7620U2_DS_v1.5_05012022_Confidential.pdf)
+- [Library Examples](https://github.com/Seeed-Studio/Grove_Gesture/tree/master/examples)
 - [Gesture Recognition Basics](https://en.wikipedia.org/wiki/Gesture_recognition)
-- [I2C Protocol](https://www.arduino.cc/en/Reference/Wire)
+- [I2C Protocol](https://docs.arduino.cc/language-reference/en/functions/communication/wire/)
 
 ---
 
 **Source Verification Date:** 2025-11-17  
 **Seeed Wiki Last Checked:** 2025-11-17  
-**Library Version:** Check [releases](https://github.com/Seeed-Studio/Gesture_PAJ7620/releases)
+**Library Version:** Check [releases](https://github.com/Seeed-Studio/Grove_Gesture/releases)

@@ -21,7 +21,7 @@ The Grove Light Sensor detects ambient light intensity using a photoresistor (li
 - **Output Range:** 0 - 1023 (10-bit ADC on most Arduino boards)
 - **Wiring:** Connect to Grove Base Shield analog port using 4-pin Grove cable
 
-![Grove Light Sensor](https://files.seeedstudio.com/wiki/Grove-Light_Sensor/img/light_sensor.jpg)
+![Grove Light Sensor](https://files.seeedstudio.com/wiki/Grove_Light_Sensor/images/cover.jpg)
 
 **Important:** The Arduino Uno R4 WiFi has 14-bit ADC (0-16383 range) instead of 10-bit.
 
@@ -189,7 +189,7 @@ See [integration recipes](../../integrations/) for projects combining Light Sens
 ## Additional Resources
 
 - [Arduino analogRead() Reference](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogRead/)
-- [Arduino map() Function](https://www.arduino.cc/reference/en/language/functions/math/map/)
+- [Arduino map() Function](https://docs.arduino.cc/language-reference/en/functions/math/map/)
 - [Photoresistor Wikipedia](https://en.wikipedia.org/wiki/Photoresistor)
 
 ---

@@ -11,7 +11,7 @@ The Grove Line Finder v1.1 is an infrared (IR) reflectance sensor that detects t
 ## Authoritative References
 
 - [Grove Line Finder - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Line_Finder/)
-- [IR Reflectance Sensors Guide](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
+- [IR Reflectance Sensor Hookup Guide - SparkFun](https://learn.sparkfun.com/tutorials/qrd1114-optical-detector-hookup-guide)
 
 ## Hardware Setup
 
@@ -22,7 +22,7 @@ The Grove Line Finder v1.1 is an infrared (IR) reflectance sensor that detects t
 - **Output:** Digital (HIGH = white, LOW = black)
 - **Wiring:** Connect to Grove Base Shield digital port using 4-pin Grove cable
 
-![Grove Line Finder](https://files.seeedstudio.com/wiki/Grove-Line_Finder/img/line_finder_v1.1.jpg)
+![Grove Line Finder](https://files.seeedstudio.com/wiki/Grove_Line_Finder/images/Grovelinefinder1.jpg)
 
 ## Software Prerequisites
 
@@ -309,7 +309,7 @@ See [integration recipes](../../integrations/) for projects combining line finde
 
 ## Additional Resources
 
-- [Line Following Robot Tutorial](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
+- [Line Following with IR Sensors - SparkFun](https://learn.sparkfun.com/tutorials/experiment-guide-for-redbot-with-shadow-chassis/experiment-6-line-following-with-ir-sensors)
 - [Grove Line Finder Wiki](https://wiki.seeedstudio.com/Grove-Line_Finder/)
 - [Building Line Followers](https://wiki.seeedstudio.com/Grove-Line_Finder/)
 

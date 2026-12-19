@@ -21,7 +21,7 @@ The Grove Button is a simple momentary push button (normally open) that provides
 - **Signal:** Digital HIGH (1) when pressed, LOW (0) when released
 - **Wiring:** Connect to Grove Base Shield digital port using 4-pin Grove cable
 
-![Grove Button](https://files.seeedstudio.com/wiki/Grove-Button/img/button.jpg)
+![Grove Button](https://files.seeedstudio.com/wiki/Grove_Button/img/Button.jpg)
 
 ## Software Prerequisites
 
@@ -142,7 +142,7 @@ See [integration recipes](../../integrations/) for projects combining button wit
 
 ## Additional Resources
 
-- [Arduino digitalRead() Reference](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/)
+- [Arduino digitalRead() Reference](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalread/)
 - [Arduino Debounce Tutorial](https://docs.arduino.cc/built-in-examples/digital/Debounce/)
 
 ---

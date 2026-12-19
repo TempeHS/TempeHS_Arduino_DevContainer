@@ -29,7 +29,7 @@ The Grove LED Matrix 8×8 features 64 bright red LEDs arranged in an 8×8 grid, 
 - **LED Color:** Red (620-625nm)
 - **Wiring:** Connect to Grove Base Shield I2C port using 4-pin Grove cable
 
-![Grove LED Matrix 8x8](https://files.seeedstudio.com/wiki/Grove-Red_LED_Matrix_w_Driver/img/main.jpg)
+![Grove LED Matrix 8x8](https://files.seeedstudio.com/wiki/Grove-LED_Matrix_Driver-HT16K33/img/main2.jpg)
 
 ## Software Prerequisites
 

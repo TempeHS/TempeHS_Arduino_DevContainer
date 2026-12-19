@@ -13,7 +13,7 @@ The Grove LCD RGB Backlight displays 16 characters per line across 2 lines (32 c
 
 - [Grove LCD RGB Backlight - Seeed Wiki](https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/)
 - [Grove_LCD_RGB_Backlight Library - GitHub](https://github.com/Seeed-Studio/Grove_LCD_RGB_Backlight)
-- [HD44780 LCD Controller Datasheet](https://www.sparkfun.com/datasheets/LCD/HD44780.pdf)
+- [HD44780 LCD Controller Datasheet](https://cdn.sparkfun.com/assets/9/5/f/7/b/HD44780.pdf)
 
 ## Hardware Setup
 
@@ -694,7 +694,7 @@ See [integration recipes](../../integrations/) for projects combining LCD with:
 
 ## Additional Resources
 
-- [HD44780 Datasheet](https://www.sparkfun.com/datasheets/LCD/HD44780.pdf)
+- [HD44780 Datasheet](https://cdn.sparkfun.com/assets/9/5/f/7/b/HD44780.pdf)
 - [LCD Controller Overview](https://en.wikipedia.org/wiki/Hitachi_HD44780_LCD_controller)
 - [PCA9633 RGB Driver Product Page](https://www.nxp.com/products/PCA9633)
 

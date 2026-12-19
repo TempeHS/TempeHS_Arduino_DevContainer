@@ -28,7 +28,7 @@ The Grove Loudness Sensor measures ambient sound intensity using an amplified mi
 - **Detection Range:** ~1-2 meters (typical conversation)
 - **Wiring:** Connect to Grove Base Shield analog port A0-A3 using 4-pin Grove cable
 
-![Grove Loudness Sensor](https://files.seeedstudio.com/wiki/Grove-Loudness_Sensor/img/Loudness%20Sensor_01.jpg)
+![Grove Loudness Sensor](https://files.seeedstudio.com/wiki/Grove-Loudness_Sensor/img/Loudness%20Sensor_new.jpg)
 
 ## Software Prerequisites
 

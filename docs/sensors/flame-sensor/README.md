@@ -426,7 +426,7 @@ See [integration recipes](../../integrations/) for projects combining flame sens
 ## Additional Resources
 
 - [Flame Detection Technology](https://en.wikipedia.org/wiki/Flame_detector)
-- [Fire Safety Basics](https://www.nfpa.org/Public-Education)
+- [Fire Safety Basics](https://www.nfpa.org/education-and-research/home-fire-safety)
 - [YG1006 Flame Sensor Info](https://wiki.seeedstudio.com/Grove-Flame_Sensor/)
 
 ---

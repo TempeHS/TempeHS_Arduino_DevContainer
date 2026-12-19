@@ -10,7 +10,7 @@ The Grove LED Bar v2.0 is a 10-segment LED array module driven by the MY9221 LED
 
 - **Seeed Wiki:** https://wiki.seeedstudio.com/Grove-LED_Bar/
 - **GitHub Library:** https://github.com/Seeed-Studio/Grove_LED_Bar
-- **MY9221 Datasheet:** http://www.my-semi.com/file/MY9221_BF_0.91.pdf
+- **MY9221 Datasheet:** https://files.seeedstudio.com/wiki/Grove-LED_Bar/res/MY9221_DS_1.0.pdf
 - **Grove Base Kit:** Expansion module compatible with all Grove systems
 
 ## Hardware Setup

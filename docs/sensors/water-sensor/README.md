@@ -11,7 +11,7 @@ The Grove Water Sensor detects the presence of water or conductive liquids. Uses
 ## Authoritative References
 
 - [Grove Water Sensor - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Water_Sensor/)
-- [Water Detection Systems](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
+- [Water Level Sensor Arduino Tutorial - Last Minute Engineers](https://lastminuteengineers.com/water-level-sensor-arduino-tutorial/)
 
 ## Hardware Setup
 
@@ -23,7 +23,7 @@ The Grove Water Sensor detects the presence of water or conductive liquids. Uses
 - **Output:** Digital (LOW = water detected, HIGH = dry)
 - **Wiring:** Connect to Grove Base Shield digital port using 4-pin Grove cable
 
-![Grove Water Sensor](https://files.seeedstudio.com/wiki/Grove-Water_Sensor/img/Grove-Water_Sensor-1.png)
+![Grove Water Sensor](https://files.seeedstudio.com/wiki/Grove-Water_Sensor/img/Grove-Water_Sensor_1.png)
 
 ## Software Prerequisites
 
@@ -348,7 +348,7 @@ See [integration recipes](../../integrations/) for projects combining water sens
 
 ## Additional Resources
 
-- [Water Detection Systems](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
+- [Water Level Sensor Arduino Tutorial - Last Minute Engineers](https://lastminuteengineers.com/water-level-sensor-arduino-tutorial/)
 - [Leak Detection Guide](https://en.wikipedia.org/wiki/Water_sensor)
 - [Sensor Maintenance Tips](https://wiki.seeedstudio.com/Grove-Water_Sensor/)
 

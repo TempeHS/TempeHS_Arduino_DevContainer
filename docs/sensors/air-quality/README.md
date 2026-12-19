@@ -24,7 +24,7 @@ The Grove Air Quality Sensor v1.3 detects harmful gases including carbon monoxid
 - **Detection Range:** 10-1000ppm (various gases)
 - **Wiring:** Connect to Grove Base Shield analog port using 4-pin Grove cable
 
-![Grove Air Quality](https://files.seeedstudio.com/wiki/Grove_Air_Quality_Sensor_v1.3/img/Grove%20Air%20Quality%20Sensor_01.jpg)
+![Grove Air Quality](https://files.seeedstudio.com/wiki/Grove_Air_Quality_Sensor_v1.3/img/Grove%20Air%20Quality%20Sensor_big.jpg)
 
 ## Software Prerequisites
 
@@ -337,7 +337,7 @@ See [integration recipes](../../integrations/) for projects combining air qualit
 
 ## Additional Resources
 
-- [TP-401A Datasheet](http://wiki.seeedstudio.com/Grove-Air_Quality_Sensor_v1.3/)
+- [MP503 Gas Sensor Datasheet](https://files.seeedstudio.com/wiki/Grove_Air_Quality_Sensor_v1.3/res/Mp503%20English.pdf)
 - [Air Quality Index Guide](https://www.airnow.gov/aqi/aqi-basics/)
 - [Indoor Air Quality](https://www.epa.gov/indoor-air-quality-iaq)
 

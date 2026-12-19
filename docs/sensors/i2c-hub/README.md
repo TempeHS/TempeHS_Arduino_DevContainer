@@ -28,7 +28,7 @@ The Grove I2C Hub expands a single I2C port into 6 independent I2C connections, 
 - **Bus Capacitance:** Each device adds ~10-20pF
 - **Wiring:** Connect hub input to Arduino I2C port, connect I2C devices to any of 6 output ports
 
-![Grove I2C Hub](https://files.seeedstudio.com/wiki/Grove-I2C_Hub/img/I2C_hub_v1.3.jpg)
+![Grove I2C Hub](https://files.seeedstudio.com/products/103020272/img/grove-i2c-hub-6-port-preview.jpg)
 
 ## Software Prerequisites
 

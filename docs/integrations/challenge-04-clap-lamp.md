@@ -443,7 +443,7 @@ This project teaches:
 - [Relay Module Guide](../sensors/relay/)
 - [LED Guide](../sensors/led/)
 - [Arduino analogRead()](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogRead/)
-- [Debouncing Tutorial](https://www.arduino.cc/en/Tutorial/BuiltInExamples/Debounce)
+- [Debouncing Tutorial](https://docs.arduino.cc/built-in-examples/digital/Debounce/)
 
 ---
 

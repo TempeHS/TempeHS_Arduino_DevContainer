@@ -29,7 +29,7 @@ The Grove Adjustable PIR (Passive Infrared) Motion Sensor detects human/animal m
   - **Time Delay Pot (T):** Controls output HIGH duration
 - **Wiring:** Connect to Grove Base Shield digital port using 4-pin Grove cable
 
-![Grove Adjustable PIR](https://files.seeedstudio.com/wiki/Grove-Adjustable_PIR_Motion_Sensor/img/Adjustable_PIR_sensor_product_view.jpg)
+![Grove Adjustable PIR](https://files.seeedstudio.com/wiki/Grove-Adjustable_PIR_Motion_Sensor/img/main.jpg)
 
 ## Software Prerequisites
 
@@ -474,7 +474,7 @@ See [integration recipes](../../integrations/) for projects combining Adjustable
 
 - [BISS0001 Datasheet](https://www.mouser.com/datasheet/2/813/BISS0001-1102356.pdf)
 - [PIR Motion Sensor Tutorial](https://lastminuteengineers.com/pir-sensor-arduino-tutorial/)
-- [Smart Lighting Design Guide](https://www.lutron.com/en-US/Education-Training/Pages/LCE/DaylightingandOccupancySensing.aspx)
+- [Smart Lighting Design Guide](https://assets.lutron.com/a/documents/3683197.pdf)
 
 ---
 

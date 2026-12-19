@@ -253,9 +253,9 @@ void loop() {
 
 - [Light Sensor Guide](../sensors/light-sensor/)
 - [LED Guide](../sensors/led/)
-- [Arduino PWM](https://www.arduino.cc/en/Tutorial/PWM)
+- [Arduino PWM](https://docs.arduino.cc/learn/microcontrollers/analog-output)
 - [Arduino analogWrite()](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogWrite/)
-- [Arduino map()](https://www.arduino.cc/reference/en/language/functions/math/map/)
+- [Arduino map()](https://docs.arduino.cc/language-reference/en/functions/math/map/)
 
 ---
 

@@ -11,7 +11,7 @@ The Grove SW-420 is a high-sensitivity vibration sensor that detects mechanical 
 ## Authoritative References
 
 - [Grove Vibration Sensor SW-420 - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Vibration_Sensor_SW-420/)
-- [SW-420 Datasheet](https://datasheet.lcsc.com/lcsc/2012081504_Shanghai-Nanyang-Sensing-Technology-SW-420_C202575.pdf)
+- [SW-420 Datasheet](https://files.seeedstudio.com/Bazaar/product_pdf/101020586.pdf)
 
 ## Hardware Setup
 
@@ -27,7 +27,7 @@ The Grove SW-420 is a high-sensitivity vibration sensor that detects mechanical 
 - **Current:** < 15mA
 - **Wiring:** Connect to Grove Base Shield digital port using 4-pin Grove cable
 
-![Grove SW-420](https://files.seeedstudio.com/wiki/Grove-Vibration_Sensor_SW-420/img/main.jpg)
+![Grove SW-420](https://files.seeedstudio.com/wiki/Grove-Vibration_Sensor-SW-420/img/main.jpg)
 
 ## Software Prerequisites
 
@@ -712,7 +712,7 @@ See [integration recipes](../../integrations/) for projects combining SW-420 wit
 
 ## Additional Resources
 
-- [SW-420 Datasheet](https://datasheet.lcsc.com/lcsc/2012081504_Shanghai-Nanyang-Sensing-Technology-SW-420_C202575.pdf)
+- [SW-420 Datasheet](https://files.seeedstudio.com/Bazaar/product_pdf/101020586.pdf)
 - [Vibration Applications](https://en.wikipedia.org/wiki/Vibration)
 - [Earthquake Monitoring and Education](https://earthquake.usgs.gov/education/)
 

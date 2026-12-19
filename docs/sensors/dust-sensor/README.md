@@ -24,7 +24,7 @@ The Grove Dust Sensor (PPD42NS) detects particulate matter (PM) in air using opt
 - **Output:** Digital pulse (Low Pulse Occupancy time)
 - **Wiring:** Connect to Grove Base Shield digital port using 4-pin Grove cable
 
-![Grove Dust Sensor](https://files.seeedstudio.com/wiki/Grove-Dust_Sensor/img/Dust_sensor.JPG)
+![Grove Dust Sensor](https://files.seeedstudio.com/wiki/Grove_Dust_Sensor/img/Dust1.JPG)
 
 ## Software Prerequisites
 

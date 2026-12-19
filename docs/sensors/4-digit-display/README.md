@@ -10,7 +10,7 @@ The Grove 4-Digit Display is a 7-segment numeric display module featuring 12 pin
 
 - **Seeed Wiki:** https://wiki.seeedstudio.com/Grove-4-Digit_Display/
 - **GitHub Library:** https://github.com/Seeed-Studio/Grove_4Digital_Display
-- **TM1637 Datasheet:** https://www.mcielectronics.cl/website_MCI/static/documents/Datasheet_TM1637.pdf
+- **TM1637 Datasheet:** https://files.seeedstudio.com/wiki/Grove-4-Digit_Display/res/TM1637_datasheet.pdf
 - **Grove Base Kit:** Part of Seeed Grove Beginner Kit expansion modules
 
 ## Hardware Setup
@@ -698,7 +698,7 @@ void loop() {
 
 - **Grove Library:** https://github.com/Seeed-Studio/Grove_4Digital_Display/blob/master/TM1637.h
 - **TM1637Display Library:** https://github.com/avishorp/TM1637
-- **Arduino Reference:** https://www.arduino.cc/reference/en/libraries/tm1637/
+- **Arduino Reference:** https://docs.arduino.cc/libraries/tm1637/
 
 ### Example Projects
 

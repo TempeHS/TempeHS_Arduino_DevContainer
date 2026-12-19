@@ -27,7 +27,7 @@ The Grove Finger-Clip Heart Rate Sensor uses the MAX30102 integrated pulse oxime
 - **Cable Length:** ~70cm (finger clip to module)
 - **Wiring:** Connect to Grove Base Shield I2C port using 4-pin Grove cable
 
-![Grove Finger Clip Heart Rate](https://files.seeedstudio.com/wiki/Grove-Finger-clip_Heart_Rate_Sensor/img/Grove-Finger-clip_Heart_Rate_Sensor_s.jpg)
+![Grove Finger Clip Heart Rate](https://files.seeedstudio.com/wiki/Grove-Finger-clip_Heart_Rate_Sensor/img/Grove-Finger-clip_Heart_Rate_Sensor.jpg)
 
 ## Software Prerequisites
 

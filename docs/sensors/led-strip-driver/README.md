@@ -31,7 +31,7 @@ The Grove LED Strip Driver provides high-current control for RGB LED strips usin
   - Connect 12V LED strip to screw terminals
   - Provide 12V external power to driver board
 
-![Grove LED Strip Driver](https://files.seeedstudio.com/wiki/Grove-LED_Strip_Driver/img/LED_Strip_Driver_01.jpg)
+![Grove LED Strip Driver](https://files.seeedstudio.com/wiki/Grove-LED_Strip_Driver/img/Grove-LED_Strip_Driver.jpg)
 
 ## Software Prerequisites
 
@@ -679,8 +679,8 @@ See [integration recipes](../../integrations/) for projects combining LED Strip 
 ## Additional Resources
 
 - [P9813 Datasheet](https://files.seeedstudio.com/wiki/Grove-LED_Strip_Driver/res/P9813_datasheet.pdf)
-- [LED Strip Power Calculator](https://www.kasync.com/2016/09/22/led-strip-power-consumption-calculator/)
-- [RGB Color Picker](https://www.google.com/search?q=color+picker)
+- [Powering NeoPixels (LED strip power budgeting) - Adafruit](https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels)
+- [RGB Color Picker - W3Schools](https://www.w3schools.com/colors/colors_picker.asp)
 
 ---
 

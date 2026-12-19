@@ -1,6 +1,7 @@
 # Grove 3-Axis Digital Accelerometer (BMA400)
 
 **Last Verified:** 2025-11-17  
+**Seeed Wiki:** https://wiki.seeedstudio.com/Grove-3-Axis_Digital_Accelerometer%C2%B116g_Ultra-low_Power-BMA400/  
 **Library Repo:** https://github.com/Seeed-Studio/Grove_3Axis_Digital_Accelerometer_BMA400
 **Connection Type:** I2C
 
@@ -10,7 +11,7 @@ The Grove BMA400 is an ultra-low-power 3-axis digital accelerometer with step co
 
 ## Authoritative References
 
-- [Grove BMA400 Library - Seeed](https://github.com/Seeed-Studio/Grove_3Axis_Digital_Accelerometer_BMA400)
+- [Grove BMA400 - Seeed Wiki](https://wiki.seeedstudio.com/Grove-3-Axis_Digital_Accelerometer%C2%B116g_Ultra-low_Power-BMA400/)
 - [Grove_BMA400 Library - GitHub](https://github.com/Seeed-Studio/Grove_3Axis_Digital_Accelerometer_BMA400)
 - [BMA400 Datasheet - Bosch Sensortec](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bma400-ds000.pdf)
 
@@ -29,7 +30,7 @@ The Grove BMA400 is an ultra-low-power 3-axis digital accelerometer with step co
 - **Activity Recognition:** Walking, running, standing still
 - **Wiring:** Connect to Grove Base Shield I2C port using 4-pin Grove cable
 
-![Grove BMA400](https://files.seeedstudio.com/wiki/Grove-3-Axis-Digital-Accelerometer-BMA400/img/main.jpg)
+![Grove BMA400](https://files.seeedstudio.com/wiki/Grove-3-Axis_Digital_Accelerometer-16g_Ultra-low_Power-BMA400/img/main.jpg)
 
 ## Software Prerequisites
 
@@ -634,7 +635,7 @@ See [integration recipes](../../integrations/) for projects combining BMA400 wit
 
 - [BMA400 Datasheet - Bosch Sensortec](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bma400-ds000.pdf)
 - [Step Counter Algorithm and Sensor API](https://github.com/boschsensortec/BMA400_SensorAPI)
-- [Pedometer Accuracy Study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5491975/)
+- [Pedometer Accuracy Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5491975/)
 
 ---
 

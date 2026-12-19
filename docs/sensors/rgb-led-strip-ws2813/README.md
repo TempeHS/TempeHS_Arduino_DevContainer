@@ -11,7 +11,7 @@ The Grove WS2813 RGB LED Strip features individually addressable RGB LEDs with 3
 ## Authoritative References
 
 - [Grove WS2813 RGB LED Strip - Seeed Product](https://www.seeedstudio.com/Grove-WS2813-RGB-LED-Strip-Waterproof-30-LED-m-1m.html)
-- [WS2813 LED Guide](https://en.wikipedia.org/wiki/LED_strip_light)
+- [LED Strip Lights - Wikipedia](https://en.wikipedia.org/wiki/LED_strip_light)
 - [FastLED Library Documentation](http://fastled.io/)
 - [Adafruit NeoPixel Guide](https://learn.adafruit.com/adafruit-neopixel-uberguide)
 
@@ -32,7 +32,7 @@ The Grove WS2813 RGB LED Strip features individually addressable RGB LEDs with 3
 - **Waterproof:** IP65 (silicon sleeve)
 - **Wiring:** Connect to Grove Base Shield digital port using 4-pin Grove cable
 
-![Grove WS2813 LED Strip](https://files.seeedstudio.com/wiki/Grove-WS2813-RGB-LED-Strip/img/main.jpg)
+![Grove WS2813 LED Strip](https://media-cdn.seeedstudio.com/media/catalog/product/h/t/httpsstatics3.seeedstudio.comseeedfile2018-08bazaar906594_30_1.jpg)
 
 ## Software Prerequisites
 
@@ -667,9 +667,9 @@ See [integration recipes](../../integrations/) for projects combining RGB LED st
 ## Additional Resources
 
 - [FastLED Library Documentation](http://fastled.io/)
-- [WS2813 LED Guide](https://en.wikipedia.org/wiki/LED_strip_light)
+- [LED Strip Lights - Wikipedia](https://en.wikipedia.org/wiki/LED_strip_light)
 - [NeoPixel Best Practices](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices)
-- [LED Strip Power Calculator](https://www.kasync.com/2016/09/22/led-strip-power-consumption-calculator/)
+- [Powering NeoPixels (LED strip power budgeting) - Adafruit](https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels)
 
 ---
 

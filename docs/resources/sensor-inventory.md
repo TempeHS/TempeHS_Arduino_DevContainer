@@ -79,12 +79,12 @@ These sensors are marked with ⭐ in the catalog and form the standard classroom
 
 | Sensor                  | Type    | Port  | Wiki Link                                                                                 | Guide                                               | Status        |
 | ----------------------- | ------- | ----- | ----------------------------------------------------------------------------------------- | --------------------------------------------------- | ------------- |
-| Mini PIR Motion         | Digital | D2-D8 | [Wiki](https://wiki.seeedstudio.com/Grove-PIR_Motion_Sensor/)                             | [Guide](../sensors/mini-pir-motion/)                | ✅ Documented |
+| Mini PIR Motion         | Digital | D2-D8 | [Product](https://www.seeedstudio.com/Grove-mini-PIR-motion-sensor-p-2930.html)                             | [Guide](../sensors/mini-pir-motion/)                | ✅ Documented |
 | Adjustable PIR Motion   | Digital | D2-D8 | [Wiki](https://wiki.seeedstudio.com/Grove-Adjustable_PIR_Motion_Sensor/)                  | [Guide](../sensors/adjustable-pir-motion/)          | ✅ Documented |
 | Ultrasonic Ranger ⭐    | Digital | D2-D8 | [Wiki](https://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/)                             | [Guide](../sensors/ultrasonic-ranger/)              | ✅ Documented |
 | 3-Axis Accelerometer ⭐ | I2C     | I2C   | [Wiki](https://wiki.seeedstudio.com/Grove-3-Axis-Digital-Accelerometer-LIS3DHTR/)         | [Guide](../sensors/3-axis-accelerometer/)           | ✅ Documented |
 | Time of Flight          | I2C     | I2C   | [Wiki](https://wiki.seeedstudio.com/Grove-Time_of_Flight_Distance_Sensor-VL53L0X/)        | [Guide](../sensors/time-of-flight-vl53l0x/)         | ✅ Documented |
-| Thermal Camera          | I2C     | I2C   | [Datasheet](https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90621) | [Guide](../sensors/thermal-camera-mlx90621/)        | ✅ Documented |
+| Thermal Camera          | I2C     | I2C   | [Product](https://www.seeedstudio.com/Grove-Thermal-Imaging-Camera-MLX90621-BAB-16x4-IR-Array-with-60-FOV-p-5266.html) | [Guide](../sensors/thermal-camera-mlx90621/)        | ✅ Documented |
 | 6-Axis Accel+Gyro       | I2C     | I2C   | [Wiki](https://wiki.seeedstudio.com/Grove-6-Axis_AccelerometerAndGyroscope/)              | [Guide](../sensors/6-axis-accelerometer-gyroscope/) | ✅ Documented |
 | 3-Axis Compass          | I2C     | I2C   | [Wiki](https://wiki.seeedstudio.com/Grove-3-Axis_Digitial_Compass_v2.0/)                  | [Guide](../sensors/3-axis-compass/)                 | ✅ Documented |
 | Collision Sensor        | Digital | D2-D8 | [Product](https://www.seeedstudio.com/Grove-Collision-Sensor.html)                        | [Guide](../sensors/collision-sensor/)               | ✅ Documented |

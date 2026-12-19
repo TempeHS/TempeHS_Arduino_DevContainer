@@ -28,7 +28,7 @@ The Grove BMM150 is a 3-axis digital magnetometer (compass) that measures Earth'
 - **Temperature Range:** -40°C to +85°C
 - **Wiring:** Connect to Grove Base Shield I2C port using 4-pin Grove cable
 
-![Grove BMM150](https://files.seeedstudio.com/wiki/Grove-3-Axis_Digitial_Compass_v2.0/img/Grove-3-Axis_Digital_Compass_v2.0.JPG)
+![Grove BMM150](https://files.seeedstudio.com/wiki/Bazaar_doc/101020492/main_page.jpg)
 
 ## Software Prerequisites
 
@@ -765,9 +765,9 @@ See [integration recipes](../../integrations/) for projects combining BMM150 wit
 ## Additional Resources
 
 - [BMM150 Datasheet](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmm150-ds001.pdf)
-- [Magnetometer Calibration Guide](https://www.vectornav.com/resources/inertial-navigation-articles/magnetometer-calibration)
+- [Hard and Soft Iron Calibration - VectorNav](https://www.vectornav.com/resources/inertial-navigation-primer/specifications--and--error-budgets/specs-hsicalibration)
 - [Magnetic Declination Calculator](https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml)
-- [Hard/Soft Iron Compensation](https://www.sensorsmag.com/components/compensating-tilt-hard-iron-and-soft-iron-effects)
+- [Hard/Soft Iron Calibration - Adafruit](https://learn.adafruit.com/adafruit-sensorlab-magnetometer-calibration)
 
 ---
 

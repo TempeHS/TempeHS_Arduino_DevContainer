@@ -32,7 +32,7 @@ Grove Universal 4-pin connectors are the backbone of the Grove modular system, p
 - **Keying:** Polarized connector prevents reverse insertion
 - **Retention:** Locking mechanism holds connector securely
 
-![Grove Connectors](https://files.seeedstudio.com/wiki/Grove_System/images/2Pin&4Pin.jpg)
+![Grove Connectors](https://files.seeedstudio.com/wiki/GroveSystem/images/grove_cover.png)
 
 ## Connector Types
 
@@ -358,7 +358,7 @@ Grove 4-Pin Connector (looking at cable end)
 ## Additional Resources
 
 - [Grove System Overview](https://wiki.seeedstudio.com/Grove_System/)
-- [JST PH Connector Datasheet](https://www.jst-mfg.com/product/detail_e.php?series=199)
+- [JST PH Connector Datasheet](https://www.jst-mfg.com/product/index.php?series=199&lang=2)
 - [Grove Starter Kit Guide](https://wiki.seeedstudio.com/Grove_Starter_Kit_v3/)
 
 ---

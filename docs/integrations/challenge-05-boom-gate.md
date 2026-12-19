@@ -364,7 +364,7 @@ In real-world applications, boom gates include:
 
 - [Ultrasonic Ranger Guide](../sensors/ultrasonic-ranger/)
 - [Servo Motor Guide](../sensors/servo/)
-- [Arduino Servo Library](https://www.arduino.cc/reference/en/libraries/servo/)
+- [Arduino Servo Library](https://docs.arduino.cc/libraries/servo)
 - [Seeed Ultrasonic Library](https://github.com/Seeed-Studio/Seeed_Arduino_UltrasonicRanger)
 
 ---

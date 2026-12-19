@@ -12,7 +12,7 @@ The Grove Speaker is an audio output module with an 8Ω/2W speaker driven by a P
 
 - [Grove Speaker - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Speaker/)
 - [LM386 Audio Amplifier Datasheet](https://www.ti.com/lit/ds/symlink/lm386.pdf)
-- [Arduino Tone Function Reference](https://www.arduino.cc/reference/en/language/functions/advanced-io/tone/)
+- [Arduino Tone Function Reference](https://docs.arduino.cc/language-reference/en/functions/advanced-io/tone/)
 
 ## Hardware Setup
 
@@ -41,13 +41,7 @@ tone(speakerPin, frequency, duration);  // Play for duration (ms)
 noTone(speakerPin);               // Stop playing
 ```
 
-**Optional Enhanced Libraries:**
-
-```bash
-# For more advanced audio
-cd ~/Arduino/libraries
-git clone https://github.com/arduino/arduino-tone
-```
+No library installation is required: `tone()` and `noTone()` are built into the Arduino core. See the [tone() reference](https://docs.arduino.cc/language-reference/en/functions/advanced-io/tone/).
 
 ## Example Code
 
@@ -692,10 +686,10 @@ See [integration recipes](../../integrations/) for projects combining speaker wi
 
 ## Additional Resources
 
-- [Arduino Tone Tutorial](https://www.arduino.cc/en/Tutorial/ToneMelody)
+- [Arduino Tone Tutorial](https://docs.arduino.cc/built-in-examples/digital/toneMelody)
 - [Musical Note Frequencies](https://en.wikipedia.org/wiki/Piano_key_frequencies)
 - [LM386 Application Notes](https://www.ti.com/lit/ds/symlink/lm386.pdf)
-- [Sound Effect Programming](https://www.arduino.cc/en/Tutorial/ToneMelody)
+- [Sound Effect Programming](https://docs.arduino.cc/built-in-examples/digital/toneMelody)
 
 ---
 

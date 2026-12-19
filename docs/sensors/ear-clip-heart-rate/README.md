@@ -24,7 +24,7 @@ The Grove Ear-Clip Heart Rate Sensor detects heartbeat using photoelectric pulse
 - **Cable Length:** ~120cm (ear clip to module)
 - **Wiring:** Connect to Grove Base Shield digital port using 4-pin Grove cable
 
-![Grove Ear Clip Heart Rate](https://files.seeedstudio.com/wiki/Grove-Ear-clip_Heart_Rate_Sensor/img/Grove-Ear-clip-Heart-Rate-Sensor-1.jpg)
+![Grove Ear Clip Heart Rate](https://files.seeedstudio.com/wiki/Grove-Ear-clip_Heart_Rate_Sensor/img/Heart_rate_ear_clip_kit.jpg)
 
 ## Software Prerequisites
 
@@ -444,7 +444,7 @@ See [integration recipes](../../integrations/) for projects combining heart rate
 ## Additional Resources
 
 - [Photoplethysmography Theory](https://en.wikipedia.org/wiki/Photoplethysmogram)
-- [Heart Rate Variability](https://www.heart.org/en/healthy-living/fitness/fitness-basics/heart-rate-variability)
+- [What Is Heart Rate Variability? - Harvard Health](https://www.harvardhealth.org/heart-health/what-is-heart-rate-variability)
 - [Target Heart Rate Zones](https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates)
 
 ---

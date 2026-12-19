@@ -602,7 +602,7 @@ This project teaches:
 - [Button Guide](../sensors/button/)
 - [LED Guide](../sensors/led/)
 - [Buzzer Guide](../sensors/buzzer/)
-- [Arduino State Machines](https://www.arduino.cc/en/Tutorial/BuiltInExamples/StateChangeDetection)
+- [Arduino State Machines](https://docs.arduino.cc/built-in-examples/digital/StateChangeDetection/)
 - [Reed Switch Basics](https://en.wikipedia.org/wiki/Reed_switch)
 
 ---

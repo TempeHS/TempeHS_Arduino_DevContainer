@@ -11,7 +11,7 @@ The Grove MQ-3 gas sensor detects alcohol vapor (ethanol) and is suitable for br
 ## Authoritative References
 
 - [Grove Gas Sensor MQ-3 - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ3/)
-- [MQ-3 Datasheet](https://www.sparkfun.com/datasheets/Sensors/MQ-3.pdf)
+- [MQ-3 Datasheet](https://cdn.sparkfun.com/assets/6/a/1/7/b/MQ-3.pdf)
 - [Gas Sensor Overview](https://en.wikipedia.org/wiki/Gas_detector)
 
 ## Hardware Setup
@@ -28,7 +28,7 @@ The Grove MQ-3 gas sensor detects alcohol vapor (ethanol) and is suitable for br
 - **Burn-in Time:** 24-48 hours before first use
 - **Wiring:** Connect to Grove Base Shield analog port using 4-pin Grove cable
 
-![Grove MQ-3 Sensor](https://files.seeedstudio.com/wiki/Grove-Gas_Sensor-MQ3/img/MQ-3.jpg)
+![Grove MQ-3 Sensor](https://files.seeedstudio.com/wiki/Grove-Gas_Sensor-MQ3/img/wiki.jpg)
 
 **⚠️ SAFETY WARNINGS:**
 
@@ -691,9 +691,9 @@ See [integration recipes](../../integrations/) for projects combining MQ-3 with:
 
 ## Additional Resources
 
-- [MQ-3 Datasheet](https://www.sparkfun.com/datasheets/Sensors/MQ-3.pdf)
+- [MQ-3 Datasheet](https://cdn.sparkfun.com/assets/6/a/1/7/b/MQ-3.pdf)
 - [Gas Sensor Overview](https://en.wikipedia.org/wiki/Gas_detector)
-- [Alcohol Detection Technology](https://www.nhtsa.gov/technology-innovation/alcohol-detection)
+- [Driver Alcohol Detection System for Safety (DADSS)](https://www.dadss.org/)
 - [Breathalyzer Types Comparison](https://en.wikipedia.org/wiki/Breathalyzer)
 
 ---

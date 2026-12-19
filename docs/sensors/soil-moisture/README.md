@@ -24,7 +24,7 @@ The Grove Capacitive Moisture Sensor measures soil moisture using capacitive sen
 - **Probe Material:** PCB substrate (no exposed metal)
 - **Wiring:** Connect to Grove Base Shield analog port using 4-pin Grove cable
 
-![Grove Soil Moisture](https://files.seeedstudio.com/wiki/Grove-Capacitive_Moisture_Sensor-Corrosion-Resistant/img/Thumbnail.jpg)
+![Grove Soil Moisture](https://files.seeedstudio.com/wiki/Grove-Capacitive_Moisture_Sensor_Corrosion_Resistant/img/main.jpg)
 
 ## Software Prerequisites
 
@@ -406,7 +406,7 @@ See [integration recipes](../../integrations/) for projects combining soil moist
 
 - [Capacitive Sensing Guide](https://en.wikipedia.org/wiki/Capacitive_sensing)
 - [Plant Watering Needs](https://www.epa.gov/watersense/watering-tips)
-- [Soil Moisture Basics](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
+- [Soil Moisture Sensor Hookup Guide - SparkFun](https://learn.sparkfun.com/tutorials/soil-moisture-sensor-hookup-guide)
 
 ---
 

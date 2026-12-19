@@ -18,7 +18,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-About hardware liability read it here https://pieeg.com/liability-pieeg/  
+About hardware liability read it here https://www.pieeg.com/liability  
 PiEEG devices – PiEEG, ardEEG, JNEEG
 
 You are fully responsible for your personal decision to purchase this device and, ultimately, for its safe use. PiEEG devices are not a medical device and has not been certified by any government regulatory agency for use with the human body. Use it at your own risk.

@@ -12,7 +12,7 @@ The TCS34725 RGB Color Sensor uses a high-quality TAOS TCS34725 color light-to-d
 ## Authoritative References
 
 - [Adafruit TCS34725 Library - GitHub](https://github.com/adafruit/Adafruit_TCS34725)
-- [TCS34725 Datasheet - AMS](https://ams.com/documents/20143/36005/TCS3472_DS000390_3-00.pdf)
+- [TCS34725 Datasheet - AMS](https://files.seeedstudio.com/wiki/Grove-I2C_Color_Sensor/res/TCS3472%20Datasheet.pdf)
 - [TempeHS Example Code](https://github.com/TempeHS/TempeHS_Ardunio_Boilerplate/tree/main/TempeHS_Sensor_Catalogue/Examples/IIC_TCS34725_RGB_Color_Sensor)
 
 ## Hardware Setup
@@ -588,7 +588,7 @@ See [integration recipes](../../integrations/) for projects combining TCS34725 w
 
 ## Additional Resources
 
-- [TCS34725 Datasheet](https://ams.com/documents/20143/36005/TCS3472_DS000390_3-00.pdf)
+- [TCS34725 Datasheet](https://files.seeedstudio.com/wiki/Grove-I2C_Color_Sensor/res/TCS3472%20Datasheet.pdf)
 - [Adafruit TCS34725 Guide](https://learn.adafruit.com/adafruit-color-sensors/overview)
 - [Color Science Tutorial](https://en.wikipedia.org/wiki/Color_space)
 

@@ -1,7 +1,7 @@
 # Grove Mini PIR Motion Sensor
 
 **Last Verified:** 2025-11-17  
-**Seeed Wiki:** https://wiki.seeedstudio.com/Grove-PIR_Motion_Sensor/
+**Product Page:** https://www.seeedstudio.com/Grove-mini-PIR-motion-sensor-p-2930.html
 **Connection Type:** Digital
 
 ## Overview
@@ -10,8 +10,8 @@ The Grove Mini PIR (Passive Infrared) Motion Sensor detects human/animal movemen
 
 ## Authoritative References
 
-- [Grove PIR Motion Sensor - Seeed Wiki](https://wiki.seeedstudio.com/Grove-PIR_Motion_Sensor/)
-- [PIR Sensor Technology Explained](https://www.adafruit.com/product/189)
+- [Grove Mini PIR Motion Sensor - Seeed Product](https://www.seeedstudio.com/Grove-mini-PIR-motion-sensor-p-2930.html)
+- [How PIR Sensors Work - Adafruit](https://learn.adafruit.com/pir-passive-infrared-proximity-motion-sensor)
 
 ## Hardware Setup
 
@@ -27,7 +27,7 @@ The Grove Mini PIR (Passive Infrared) Motion Sensor detects human/animal movemen
 - **Block Time:** 2.5 seconds (minimum between detections)
 - **Wiring:** Connect to Grove Base Shield digital port using 4-pin Grove cable
 
-![Grove Mini PIR](https://files.seeedstudio.com/wiki/Grove-mini_PIR_motion_sensor/img/Grove-mini_PIR_motion_sensor.jpg)
+![Grove Mini PIR](https://media-cdn.seeedstudio.com/media/catalog/product/h/t/httpsstatics3.seeedstudio.comseeedfile2017-08bazaar542641_1.jpg)
 
 ## Software Prerequisites
 
@@ -45,7 +45,7 @@ No library required - uses standard `digitalRead()`.
     4. 170° wide detection angle
     5. 2.5s delay between detections
   Author: Ben Jones 14/7/23
-  Source: https://wiki.seeedstudio.com/Grove-PIR_Motion_Sensor/
+  Source: https://www.seeedstudio.com/Grove-mini-PIR-motion-sensor-p-2930.html
 */
 
 const int pirPin = 2;
@@ -550,7 +550,7 @@ See [integration recipes](../../integrations/) for projects combining Mini PIR w
 
 - [How PIR Sensors Work - Adafruit](https://learn.adafruit.com/pir-passive-infrared-proximity-motion-sensor/)
 - [PIR Sensor Interfacing](https://lastminuteengineers.com/pir-sensor-arduino-tutorial/)
-- [PIR Sensor Applications](https://www.electronicshub.org/pir-sensor/)
+- [PIR Sensor Applications](https://www.electronicshub.org/pir-sensor-based-security-alarm-system/)
 
 ---
 

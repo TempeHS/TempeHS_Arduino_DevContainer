@@ -12,8 +12,8 @@ The Grove Servo Motor is a standard 180° positional rotation servo. Can rotate 
 ## Authoritative References
 
 - [Grove Servo - Seeed Wiki](https://wiki.seeedstudio.com/Grove-Servo/)
-- [Arduino Servo Library](https://www.arduino.cc/reference/en/libraries/servo/)
-- [Servo Motor Basics](https://www.arduino.cc/en/Reference/Servo)
+- [Arduino Servo Library](https://docs.arduino.cc/libraries/servo)
+- [Servo Motor Basics](https://docs.arduino.cc/libraries/servo)
 
 ## Hardware Setup
 
@@ -26,7 +26,7 @@ The Grove Servo Motor is a standard 180° positional rotation servo. Can rotate 
 - **Connector:** 3-wire Grove cable (signal, VCC, GND)
 - **Wiring:** Connect to Grove Base Shield digital port (PWM capable) using 3-pin Grove cable
 
-![Grove Servo](https://files.seeedstudio.com/wiki/Grove-Servo/img/Grove—Servo_product_1.jpg)
+![Grove Servo](https://files.seeedstudio.com/wiki/Grove-Servo/img/Grove%E2%80%94Servo.jpg)
 
 **Important:** Servo requires more current than microcontroller pins can provide. Grove Base Shield powers servo from external supply or USB (usually sufficient for single servo).
 
@@ -437,7 +437,7 @@ See [integration recipes](../../integrations/) for projects combining servo with
 
 ## Additional Resources
 
-- [Arduino Servo Library Reference](https://www.arduino.cc/reference/en/libraries/servo/)
+- [Arduino Servo Library Reference](https://docs.arduino.cc/libraries/servo)
 - [Servo Motor Library](https://docs.arduino.cc/libraries/servo/)
 - [How Servos Work](https://en.wikipedia.org/wiki/Servomotor)
 - [Powering Servos Guide](https://learn.adafruit.com/adafruit-arduino-lesson-14-servo-motors)

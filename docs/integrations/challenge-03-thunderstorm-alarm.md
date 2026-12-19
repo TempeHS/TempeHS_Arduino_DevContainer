@@ -530,8 +530,8 @@ This project teaches:
 - [Air Pressure Sensor Guide](../sensors/air-pressure/)
 - [LED Guide](../sensors/led/)
 - [Buzzer Guide](../sensors/buzzer/)
-- [Understanding Low Pressure Systems](https://www.weather.gov/jetstream/pressure)
-- [Barometric Pressure and Weather](https://www.weather.gov/jetstream/pressure)
+- [Understanding Low Pressure Systems](https://www.noaa.gov/jetstream/atmosphere/air-pressure)
+- [Barometric Pressure and Weather](https://www.noaa.gov/jetstream/atmosphere/air-pressure)
 
 ---
 

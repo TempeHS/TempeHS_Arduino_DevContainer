@@ -193,7 +193,7 @@ These built-in libraries don't require installation:
 
 ### Servo
 
-- **Documentation:** [Arduino Servo Library](https://www.arduino.cc/reference/en/libraries/servo/)
+- **Documentation:** [Arduino Servo Library](https://docs.arduino.cc/libraries/servo)
 - **Include:** `#include <Servo.h>`
 - **Used By:** Servo motors
 - **Key APIs:**
@@ -221,7 +221,7 @@ void loop() {
 
 ### Wire (I2C Communication)
 
-- **Documentation:** [Arduino Wire Library](https://www.arduino.cc/reference/en/language/functions/communication/wire/)
+- **Documentation:** [Arduino Wire Library](https://docs.arduino.cc/language-reference/en/functions/communication/wire/)
 - **Include:** `#include <Wire.h>`
 - **Used By:** All I2C sensors (Temperature, Humidity, Accelerometer, OLED, etc.)
 - **Key APIs:**

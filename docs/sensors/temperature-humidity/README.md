@@ -24,7 +24,7 @@ The Grove Temperature & Humidity Sensor (DHT20) accurately measures ambient temp
 - **Humidity Range:** 0% to 100% RH
 - **Wiring:** Connect to Grove Base Shield I2C port using 4-pin Grove cable
 
-![Grove DHT20](https://files.seeedstudio.com/wiki/Grove-Temperature-Humidity-Sensor/Tem-humidity-sensor-new.jpg)
+![Grove DHT20](https://files.seeedstudio.com/wiki/Grove-Temperature-Humidity-Sensor/Tem-humidity-sensor1.jpg)
 
 ## Software Prerequisites
 
@@ -260,7 +260,7 @@ See [integration recipes](../../integrations/) for projects combining Temperatur
 ## Additional Resources
 
 - [DHT Sensor Library Documentation](https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor)
-- [Heat Index Calculator](https://en.wikipedia.org/wiki/Heat_index)
+- [Heat Index Calculator - NOAA](https://www.wpc.ncep.noaa.gov/html/heatindex.shtml)
 - [Relative Humidity](https://en.wikipedia.org/wiki/Relative_humidity)
 
 ---

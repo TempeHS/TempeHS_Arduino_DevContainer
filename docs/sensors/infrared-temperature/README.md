@@ -24,7 +24,7 @@ The Grove Infrared Temperature Sensor measures temperature without physical cont
 - **Operating Voltage:** 3.3V - 5V
 - **Wiring:** Connect to Grove Base Shield analog port using 4-pin Grove cable
 
-![Grove IR Temperature](https://files.seeedstudio.com/wiki/Grove-Infrared_Temperature_Sensor/img/Grove_-_Infrared_Temperature_Sensor.jpg)
+![Grove IR Temperature](https://files.seeedstudio.com/wiki/Grove-Infrared_Temperature_Sensor/img/main.jpg)
 
 ## Software Prerequisites
 
@@ -344,9 +344,9 @@ See [integration recipes](../../integrations/) for projects combining IR tempera
 
 ## Additional Resources
 
-- [MLX90615 Datasheet](https://www.melexis.com/en/product/MLX90615/Digital-Plug-Play-Infrared-Thermometer-TO-Can)
+- [Grove IR Temperature Sensor (MLX90615) Datasheet - Seeed](https://files.seeedstudio.com/Bazaar/product_pdf/101020077.pdf)
 - [Infrared Thermometry Guide](https://en.wikipedia.org/wiki/Infrared_thermometer)
-- [Emissivity Reference](https://www.thermoworks.com/emissivity-table/)
+- [Emissivity Reference](https://www.thermoworks.com/blogs/learning-center/emissivity-table)
 
 ---
 

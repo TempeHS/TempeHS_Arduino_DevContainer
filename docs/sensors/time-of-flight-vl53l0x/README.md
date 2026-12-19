@@ -30,7 +30,7 @@ The Grove VL53L0X is a Time-of-Flight (ToF) laser-ranging sensor providing preci
 - **Ambient Light Immunity:** High (works in bright sunlight)
 - **Wiring:** Connect to Grove Base Shield I2C port using 4-pin Grove cable
 
-![Grove VL53L0X](https://files.seeedstudio.com/wiki/Grove-Time_of_Flight_Distance_Sensor-VL53L0X/img/main.jpg)
+![Grove VL53L0X](https://files.seeedstudio.com/wiki/Grove-Time_of_Flight_Distance_Sensor-VL53L0X-/img/main.JPG)
 
 **⚠️ LASER SAFETY:**
 
@@ -701,7 +701,7 @@ See [integration recipes](../../integrations/) for projects combining VL53L0X wi
 
 - [VL53L0X Datasheet](https://www.st.com/resource/en/datasheet/vl53l0x.pdf)
 - [Time-of-Flight Explained](https://en.wikipedia.org/wiki/Time-of-flight_camera)
-- [Laser Safety Standards](https://www.fda.gov/radiation-emitting-products/laser-products-and-instruments)
+- [Laser Safety Standards](https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-products-and-instruments)
 
 ---
 

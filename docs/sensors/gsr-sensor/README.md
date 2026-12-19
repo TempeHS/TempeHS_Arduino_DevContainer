@@ -503,7 +503,7 @@ See [integration recipes](../../integrations/) for projects combining GSR sensor
 ## Additional Resources
 
 - [Electrodermal Activity (EDA)](https://en.wikipedia.org/wiki/Electrodermal_activity)
-- [Biofeedback Therapy](https://www.mayoclinic.org/tests-procedures/biofeedback/about/pac-20384664)
+- [Biofeedback - Cleveland Clinic](https://my.clevelandclinic.org/health/treatments/13354-biofeedback)
 - [GSR in Psychology Research](https://en.wikipedia.org/wiki/Galvanic_skin_response)
 
 ---

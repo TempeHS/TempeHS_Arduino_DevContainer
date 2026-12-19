@@ -13,7 +13,7 @@ The Grove I2C Color Sensor detects RGB color values using a TCS3414CS sensor wit
 
 - [Grove I2C Color Sensor - Seeed Wiki](https://wiki.seeedstudio.com/Grove-I2C_Color_Sensor/)
 - [Grove_I2C_Color_Sensor Library - GitHub](https://github.com/Seeed-Studio/Grove_I2C_Color_Sensor)
-- [TCS3414CS Datasheet - AMS](https://ams.com/documents/20143/36005/TCS3414CS_DS000177_2-00.pdf)
+- [TCS3414CS Datasheet - AMS](https://files.seeedstudio.com/wiki/Grove-I2C_Color_Sensor/res/TCS3404_TCS3414-A.pdf)
 
 ## Hardware Setup
 
@@ -682,8 +682,8 @@ See [integration recipes](../../integrations/) for projects combining I2C color 
 
 ## Additional Resources
 
-- [TCS3414CS Datasheet](https://ams.com/documents/20143/36005/TCS3414CS_DS000177_2-00.pdf)
-- [Color Theory Basics](https://www.interaction-design.org/literature/topics/color-theory)
+- [TCS3414CS Datasheet](https://files.seeedstudio.com/wiki/Grove-I2C_Color_Sensor/res/TCS3404_TCS3414-A.pdf)
+- [Color Theory Basics](https://ixdf.org/literature/topics/color-theory)
 - [RGB vs HSV Color Spaces](https://programmingdesignsystems.com/color/color-models-and-color-spaces/)
 
 ---

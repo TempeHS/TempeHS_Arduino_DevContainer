@@ -32,7 +32,7 @@ The Grove Thumb Joystick provides bi-axial analog input with an integrated push 
   - Button → D2
   - VCC/GND via Grove cable
 
-![Grove Joystick](https://files.seeedstudio.com/wiki/Grove-Thumb_Joystick/img/Thumb_Joystick.jpg)
+![Grove Joystick](https://files.seeedstudio.com/wiki/Grove-Thumb_Joystick/img/Bgjoy1.jpg)
 
 ## Software Prerequisites
 
@@ -750,7 +750,7 @@ See [integration recipes](../../integrations/) for projects combining joystick w
 
 - [Joystick Basics - SparkFun](https://learn.sparkfun.com/tutorials/thumb-joystick-hookup-guide)
 - [Arduino Joystick Tutorial](https://arduinogetstarted.com/tutorials/arduino-joystick)
-- [Game Controller Design](https://www.gamedeveloper.com/design/game-controller-design-lessons-from-the-past)
+- [Game Controller - Wikipedia](https://en.wikipedia.org/wiki/Game_controller)
 
 ---
 

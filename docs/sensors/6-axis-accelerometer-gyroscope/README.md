@@ -28,7 +28,7 @@ The Grove LSM6DS3 combines a 3-axis accelerometer and 3-axis gyroscope in a sing
 - **FIFO Buffer:** 4KB (up to 682 data samples)
 - **Wiring:** Connect to Grove Base Shield I2C port using 4-pin Grove cable
 
-![Grove LSM6DS3](https://files.seeedstudio.com/wiki/Grove-6-Axis_AccelerometerAndGyroscope/img/main.jpg)
+![Grove LSM6DS3](https://files.seeedstudio.com/wiki/Grove-6-Axis_AccelerometerAndGyroscope/img/Grove-6-Axis_AccelerometerAndGyroscope_product_view_1200_s.jpg)
 
 ## Software Prerequisites
 
@@ -713,9 +713,9 @@ See [integration recipes](../../integrations/) for projects combining LSM6DS3 wi
 ## Additional Resources
 
 - [LSM6DS3 Library](https://github.com/Seeed-Studio/Seeed_Arduino_LSM6DS3)
-- [IMU Fundamentals](https://www.sparkfun.com/pages/accel_gyro_guide)
+- [IMU Fundamentals](https://www.sparkfun.com/accel-gyro-guide)
 - [Sensor Fusion Algorithms](https://www.mdpi.com/1424-8220/15/8/19302)
-- [Complementary Filter Explained](https://en.wikipedia.org/wiki/Complementary_filter)
+- [Complementary Filter Explained](https://ahrs.readthedocs.io/en/latest/filters/complementary.html)
 
 ---
 

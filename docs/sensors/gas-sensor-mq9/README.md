@@ -25,7 +25,7 @@ The Grove Gas Sensor (MQ9) detects carbon monoxide (CO), methane (CH4), and liqu
 - **Load Resistance:** Adjustable (5-47kΩ)
 - **Wiring:** Connect to Grove Base Shield analog port using 4-pin Grove cable
 
-![Grove MQ9 Gas Sensor](https://files.seeedstudio.com/wiki/Grove-Gas_Sensor-MQ9/img/Grove-Gas_Sensor-MQ9_big.jpg)
+![Grove MQ9 Gas Sensor](https://files.seeedstudio.com/wiki/Grove-Gas_Sensor-MQ9/img/Grove_MQ3_Gas_Sensor.jpg)
 
 ## Software Prerequisites
 
@@ -419,7 +419,7 @@ See [integration recipes](../../integrations/) for projects combining MQ9 gas se
 
 - [Grove MQ-9 Product Page](https://www.seeedstudio.com/Grove-Gas-Sensor-MQ9.html)
 - [Gas Sensor Overview](https://en.wikipedia.org/wiki/Gas_detector)
-- [Carbon Monoxide Safety](https://www.cdc.gov/co/default.htm)
+- [Carbon Monoxide Safety](https://www.cdc.gov/carbon-monoxide/about/index.html)
 
 ---
 

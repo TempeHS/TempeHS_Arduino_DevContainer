@@ -2,7 +2,7 @@
 
 **Last Verified:** 2025-11-18  
 **Reference:** https://github.com/pieeg-club/ardEEG  
-**Product Page:** https://pieeg.com/ardeeg/  
+**Product Page:** https://www.pieeg.com/hardware/ardeeg  
 **Connection Type:** SPI (Shield)
 
 ## Overview
@@ -12,8 +12,8 @@ The ardEEG is an Arduino UNO R4 WiFi shield designed to measure biosignals inclu
 ## Authoritative References
 
 - [ardEEG GitHub Repository](https://github.com/pieeg-club/ardEEG)
-- [PiEEG Official Website](https://pieeg.com/)
-- [LinkedIn Updates](https://www.linkedin.com/company/96475004/admin/feed/posts/)
+- [PiEEG Official Website](https://www.pieeg.com/)
+- [LinkedIn Updates](https://www.linkedin.com/company/96475004/)
 - [Research Paper](https://doi.org/10.20944/preprints202405.1643.v1) - Rakhmatulin, I. "Low-Cost Shield ardEEG to Measure EEG with Arduino Uno R4 WiFi"
 - [Video Tutorial](https://youtu.be/s_5mDDUFp6E)
 - [Colab Manual](https://colab.research.google.com/drive/1xW6fwzVdLH83zHoorjeWai6SdZoOanfA)
@@ -684,8 +684,8 @@ void loop() {
 
 The original repository includes example datasets:
 
-- **Alpha Detection:** [Dataset](https://github.com/Ildaron/ardEEG/tree/main/dataset/alpha) - Eyes open vs. closed
-- **Artifact Detection:** [Dataset](https://github.com/Ildaron/ardEEG/tree/main/dataset/artefacts) - Blinks and chewing
+- **Alpha Detection:** [Dataset](https://github.com/pieeg-club/ardEEG/tree/main/dataset/alpha) - Eyes open vs. closed
+- **Artifact Detection:** [Dataset](https://github.com/pieeg-club/ardEEG/tree/main/dataset/artefacts) - Blinks and chewing
 
 Example signal characteristics:
 
@@ -833,7 +833,7 @@ See [integration recipes](../../integrations/) for projects combining ardEEG wit
 ## Additional Resources
 
 - [Original Repository](https://github.com/pieeg-club/ardEEG) - Full source code and datasets
-- [PiEEG Website](https://pieeg.com/) - Product information and updates
+- [PiEEG Website](https://www.pieeg.com/) - Product information and updates
 - [Research Paper](https://doi.org/10.20944/preprints202405.1643.v1) - Technical validation
 - [Video Tutorial](https://youtu.be/s_5mDDUFp6E) - Hardware demonstration
 - [Colab Manual](https://colab.research.google.com/drive/1xW6fwzVdLH83zHoorjeWai6SdZoOanfA) - Interactive guide
@@ -841,7 +841,7 @@ See [integration recipes](../../integrations/) for projects combining ardEEG wit
 
 ## License
 
-This sensor documentation is based on the [ardEEG project](https://github.com/pieeg-club/ardEEG) which is licensed under the MIT License for software and SDK. Hardware and device usage subject to [PiEEG liability terms](https://pieeg.com/liability-pieeg/).
+This sensor documentation is based on the [ardEEG project](https://github.com/pieeg-club/ardEEG) which is licensed under the MIT License for software and SDK. Hardware and device usage subject to [PiEEG liability terms](https://www.pieeg.com/liability).
 
 **Local copies of original materials are stored in:**
 

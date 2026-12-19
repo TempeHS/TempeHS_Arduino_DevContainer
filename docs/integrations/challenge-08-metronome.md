@@ -579,8 +579,8 @@ This project teaches:
 - [Rotary Potentiometer Guide](../sensors/rotary-potentiometer/)
 - [Buzzer Guide](../sensors/buzzer/)
 - [OLED Display Guide](../sensors/oled-display/)
-- [Arduino tone()](https://www.arduino.cc/reference/en/language/functions/advanced-io/tone/)
-- [Arduino millis()](https://www.arduino.cc/reference/en/language/functions/time/millis/)
+- [Arduino tone()](https://docs.arduino.cc/language-reference/en/functions/advanced-io/tone/)
+- [Arduino millis()](https://docs.arduino.cc/language-reference/en/functions/time/millis/)
 - [Musical Tempo](https://en.wikipedia.org/wiki/Tempo)
 
 ---

@@ -480,7 +480,7 @@ See [integration recipes](../../integrations/) for projects combining magnetic s
 
 - [Reed Switch Theory](https://en.wikipedia.org/wiki/Reed_switch)
 - [Reed Switch Overview](https://en.wikipedia.org/wiki/Reed_switch)
-- [Security System Design](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
+- [Reed Switch Hookup Guide - SparkFun](https://learn.sparkfun.com/tutorials/reed-switch-hookup-guide)
 
 ---
 

@@ -27,7 +27,7 @@ The Grove 0.96" OLED Display features a 128×64 pixel monochrome (white) screen.
 - **I2C Address:** 0x3C (default, 0x3D alternate)
 - **Wiring:** Connect to Grove Base Shield I2C port using 4-pin Grove cable
 
-![Grove OLED Display](https://files.seeedstudio.com/wiki/Grove_OLED_Display_0.96/images/main.jpg)
+![Grove OLED Display](https://files.seeedstudio.com/wiki/Grove-OLED-Display-0.96-SSD1315-/img/Grove-OLED-Displey-0.96-SSD1315-wiki.jpg)
 
 ## Software Prerequisites
 

@@ -23,7 +23,7 @@ The Grove 3-Axis Digital Accelerometer (LIS3DHTR) measures acceleration on three
 - **Measurement Ranges:** ±2g, ±4g, ±8g, ±16g (selectable)
 - **Wiring:** Connect to Grove Base Shield I2C port using 4-pin Grove cable
 
-![Grove LIS3DHTR](https://files.seeedstudio.com/wiki/Grove-3-Axis_Digital_Accelerometer-2g-to-16g-LIS3DHTR/img/Main.jpg)
+![Grove LIS3DHTR](https://files.seeedstudio.com/products/114020121/img/114020121wiki.png)
 
 ## Software Prerequisites
 
